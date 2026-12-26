@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { formatDistance } from "../../domain/geography";
 import type { StatsData } from "../../domain/types";
 import { Modal } from "./Modal";
@@ -19,6 +20,14 @@ export function StatsPanel({
   distanceUnit,
   onReset,
 }: StatsPanelProps) {
+  const [confirmingReset, setConfirmingReset] = useState(false);
+
+  useEffect(() => {
+    if (!isOpen) {
+      setConfirmingReset(false);
+    }
+  }, [isOpen]);
+
   const winPercent =
     stats.played > 0 ? Math.round((stats.won / stats.played) * 100) : 0;
   const maxDist = Math.max(...Object.values(stats.guessDistribution), 1);
@@ -76,14 +85,39 @@ export function StatsPanel({
       )}
 
       {stats.played > 0 && (
-        <div className="flex justify-end">
-          <button
-            type="button"
-            onClick={onReset}
-            className="text-xs text-red-600 dark:text-red-400 hover:underline cursor-pointer"
-          >
-            Nullstill statistikk for dette spillet
-          </button>
+        <div className="flex items-center justify-end gap-2">
+          {confirmingReset ? (
+            <>
+              <span className="text-xs text-slate-600 dark:text-slate-300 mr-auto">
+                Nullstille statistikk for {title}?
+              </span>
+              <button
+                type="button"
+                onClick={() => setConfirmingReset(false)}
+                className="px-3 py-1.5 border border-slate-300 dark:border-slate-700 text-xs font-semibold uppercase cursor-pointer"
+              >
+                Avbryt
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  onReset();
+                  setConfirmingReset(false);
+                }}
+                className="px-3 py-1.5 bg-red-600 hover:bg-red-500 text-white text-xs font-bold uppercase cursor-pointer"
+              >
+                Nullstill
+              </button>
+            </>
+          ) : (
+            <button
+              type="button"
+              onClick={() => setConfirmingReset(true)}
+              className="text-xs text-red-600 dark:text-red-400 hover:underline cursor-pointer"
+            >
+              Nullstill statistikk for dette spillet
+            </button>
+          )}
         </div>
       )}
     </Modal>

@@ -79,9 +79,8 @@ describe("HomeHub", () => {
     ).toBeInTheDocument();
   });
 
-  it("clears played counts when clicking Nullstill spilldata with confirm returning true", async () => {
+  it("confirms in a dialog before clearing played counts on Nullstill spilldata", async () => {
     const user = userEvent.setup();
-    const confirmSpy = vi.spyOn(window, "confirm").mockReturnValue(true);
 
     writeJson(STORAGE_KEYS.stats("kommunevapen"), {
       ...createEmptyStats(),
@@ -99,11 +98,22 @@ describe("HomeHub", () => {
     expect(screen.getByText(/4 spilt/)).toBeInTheDocument();
     expect(screen.getByText(/2 spilt/)).toBeInTheDocument();
 
+    // Opening and cancelling preserves data
     await user.click(
       screen.getByRole("button", { name: "Nullstill spilldata" }),
     );
+    expect(
+      screen.getByRole("dialog", { name: "Nullstill spilldata" }),
+    ).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Avbryt" }));
+    expect(screen.getByText(/4 spilt/)).toBeInTheDocument();
 
-    expect(confirmSpy).toHaveBeenCalledTimes(1);
+    // Confirming clears all stats
+    await user.click(
+      screen.getByRole("button", { name: "Nullstill spilldata" }),
+    );
+    await user.click(screen.getByRole("button", { name: "Nullstill alt" }));
+
     expect(screen.queryByText(/spilt/)).not.toBeInTheDocument();
     expect(readJson(STORAGE_KEYS.stats("kommunevapen"))).toBeNull();
     expect(readJson(STORAGE_KEYS.stats("slagord"))).toBeNull();

@@ -126,9 +126,8 @@ describe("QuizPage integration", () => {
     expect(await screen.findByRole("table")).toBeInTheDocument();
   });
 
-  it("resets stats and deck back to Runde #1 when clicking Nullstill spilldata and confirming", async () => {
+  it("resets stats and deck back to Runde #1 when confirming Nullstill spilldata in modal", async () => {
     const user = userEvent.setup();
-    const confirmSpy = vi.spyOn(window, "confirm").mockReturnValue(true);
     window.location.hash = "#/kommunevapen";
     render(<App />);
 
@@ -142,8 +141,11 @@ describe("QuizPage integration", () => {
     await user.click(
       screen.getByRole("button", { name: "Nullstill spilldata" }),
     );
+    expect(
+      screen.getByRole("dialog", { name: "Nullstill spilldata" }),
+    ).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Nullstill alt" }));
 
-    expect(confirmSpy).toHaveBeenCalledTimes(1);
     expect(screen.getByText("Runde #1")).toBeInTheDocument();
     expect(loadStats("kommunevapen").played).toBe(0);
     expect(requireSavedDeck("kommunevapen").roundNumber).toBe(1);
