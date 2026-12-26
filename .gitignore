@@ -1,0 +1,12 @@
+# Reference repository (kept locally, not committed)
+kommundle/
+
+# Dependencies & build
+node_modules/
+dist/
+*.local
+
+# OS & editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,966 @@
+[
+  {
+    "code": "municip1820",
+    "slogan": "Et historisk sted med nye muligheter"
+  },
+  {
+    "code": "municip3428",
+    "slogan": "Der det vanskelige er en bagatell og det umulige en utfordring"
+  },
+  {
+    "code": "municip4631",
+    "slogan": "Bygd på fortida – for framtida"
+  },
+  {
+    "code": "municip3124",
+    "slogan": "Midt i naturen"
+  },
+  {
+    "code": "municip4203",
+    "slogan": "Varm, stolt og utadvendt"
+  },
+  {
+    "code": "municip3203",
+    "slogan": "Mulighetenes kommune"
+  },
+  {
+    "code": "municip4645",
+    "slogan": "Rom for eventyr!"
+  },
+  {
+    "code": "municip4627",
+    "slogan": "En kulturkommune i vekst"
+  },
+  {
+    "code": "municip1547",
+    "slogan": "Full av energi"
+  },
+  {
+    "code": "municip1576",
+    "slogan": "Vill, Vakker og Vennlig"
+  },
+  {
+    "code": "municip4641",
+    "slogan": "Det naturlege valet"
+  },
+  {
+    "code": "municip3226",
+    "slogan": "Muligheter, miljø og mangfold"
+  },
+  {
+    "code": "municip1554",
+    "slogan": "En god forbindelse"
+  },
+  {
+    "code": "municip5532",
+    "slogan": "For framtida"
+  },
+  {
+    "code": "municip4012",
+    "slogan": "Stadig bedre"
+  },
+  {
+    "code": "municip5520",
+    "slogan": "Trivsel og kvalitet i friske omgivelser"
+  },
+  {
+    "code": "municip1839",
+    "slogan": "Fremtiden skapes nå"
+  },
+  {
+    "code": "municip5630",
+    "slogan": "Heftig og begeistret"
+  },
+  {
+    "code": "municip4216",
+    "slogan": "Trygghet og trivsel"
+  },
+  {
+    "code": "municip4624",
+    "slogan": "Bli inspirert"
+  },
+  {
+    "code": "municip1804",
+    "slogan": "Bodø i vinden"
+  },
+  {
+    "code": "municip4648",
+    "slogan": "Trivselskommunen ved havet"
+  },
+  {
+    "code": "municip1813",
+    "slogan": "Midt i leia, midt i landet"
+  },
+  {
+    "code": "municip4220",
+    "slogan": "Med hjarta i Bygland"
+  },
+  {
+    "code": "municip4222",
+    "slogan": "Bykle ser langt"
+  },
+  {
+    "code": "municip4613",
+    "slogan": "Driftige folk i vakker natur!"
+  },
+  {
+    "code": "municip5632",
+    "slogan": "Fiskerihovedstaden"
+  },
+  {
+    "code": "municip3301",
+    "slogan": "Et godt sted å leve"
+  },
+  {
+    "code": "municip4016",
+    "slogan": "Driv, Drøm, Dugnad"
+  },
+  {
+    "code": "municip5528",
+    "slogan": "Den lærende kommune"
+  },
+  {
+    "code": "municip4619",
+    "slogan": "Unik frå fjell til fjord"
+  },
+  {
+    "code": "municip3416",
+    "slogan": "For framtidas generasjoner"
+  },
+  {
+    "code": "municip3240",
+    "slogan": "På historisk grunn inn i framtida"
+  },
+  {
+    "code": "municip1101",
+    "slogan": "Sammen for alle"
+  },
+  {
+    "code": "municip3420",
+    "slogan": "Elverum har hjerterom"
+  },
+  {
+    "code": "municip3220",
+    "slogan": "Mulighetenes Enebakk"
+  },
+  {
+    "code": "municip3425",
+    "slogan": "Helt naturlig"
+  },
+  {
+    "code": "municip4611",
+    "slogan": "Me gjere dè i Etne!"
+  },
+  {
+    "code": "municip3450",
+    "slogan": "Minst og best"
+  },
+  {
+    "code": "municip1853",
+    "slogan": "Midt i opplevelsen"
+  },
+  {
+    "code": "municip4219",
+    "slogan": "Hjertet i Agder"
+  },
+  {
+    "code": "municip4206",
+    "slogan": "Kysten er klar"
+  },
+  {
+    "code": "municip1841",
+    "slogan": "Folkehelsekommunen der alle trives"
+  },
+  {
+    "code": "municip4646",
+    "slogan": "Eit ope samfunn"
+  },
+  {
+    "code": "municip5049",
+    "slogan": "Aktivt og åpent"
+  },
+  {
+    "code": "municip4207",
+    "slogan": "Vilje til vekst"
+  },
+  {
+    "code": "municip3320",
+    "slogan": "Flå – Først i Hallingdal"
+  },
+  {
+    "code": "municip3429",
+    "slogan": "Lys i alle grender – folk i alle hus"
+  },
+  {
+    "code": "municip3107",
+    "slogan": "Det årnær sæ"
+  },
+  {
+    "code": "municip4214",
+    "slogan": "Enkelt og greit"
+  },
+  {
+    "code": "municip5036",
+    "slogan": "Først og fremst"
+  },
+  {
+    "code": "municip5014",
+    "slogan": "Kraft og mangfold"
+  },
+  {
+    "code": "municip3911",
+    "slogan": "Med vind i seilene"
+  },
+  {
+    "code": "municip5626",
+    "slogan": "På toppen av Norge"
+  },
+  {
+    "code": "municip3441",
+    "slogan": "Offensiv og spennende"
+  },
+  {
+    "code": "municip1838",
+    "slogan": "…Å eg veit meg eit land…"
+  },
+  {
+    "code": "municip1532",
+    "slogan": "Historisk og fremtidsretta"
+  },
+  {
+    "code": "municip1557",
+    "slogan": "Godt å leve, trygt å bo"
+  },
+  {
+    "code": "municip3230",
+    "slogan": "Nærmere enn du tror"
+  },
+  {
+    "code": "municip4211",
+    "slogan": "Best når det gjelder"
+  },
+  {
+    "code": "municip1122",
+    "slogan": "Vi strekker oss lenger"
+  },
+  {
+    "code": "municip3407",
+    "slogan": "Motor for vekst og utvikling"
+  },
+  {
+    "code": "municip3324",
+    "slogan": "Me sjåast på Gol"
+  },
+  {
+    "code": "municip3446",
+    "slogan": "Gran kommune – inkluderende, stolt og nyskapende"
+  },
+  {
+    "code": "municip1825",
+    "slogan": "Midt i blinken"
+  },
+  {
+    "code": "municip5516",
+    "slogan": "Et sted å bli glad i"
+  },
+  {
+    "code": "municip4202",
+    "slogan": "Med viten og vilje"
+  },
+  {
+    "code": "municip5045",
+    "slogan": "Kraft i elver og folk"
+  },
+  {
+    "code": "municip3417",
+    "slogan": "Den vesle kjempen"
+  },
+  {
+    "code": "municip4635",
+    "slogan": "Historisk og fremtidsretta"
+  },
+  {
+    "code": "municip1866",
+    "slogan": "Et hav av muligheter"
+  },
+  {
+    "code": "municip3101",
+    "slogan": "Fjord- og festningsbyen"
+  },
+  {
+    "code": "municip3403",
+    "slogan": "Alle tiders by"
+  },
+  {
+    "code": "municip1875",
+    "slogan": "Æventyrlandet"
+  },
+  {
+    "code": "municip5603",
+    "slogan": "Vit at æ elske dæ"
+  },
+  {
+    "code": "municip5503",
+    "slogan": "Attraktiv hele livet"
+  },
+  {
+    "code": "municip5616",
+    "slogan": "Storfiskens rike"
+  },
+  {
+    "code": "municip5055",
+    "slogan": "Inkluderende med store muligheter"
+  },
+  {
+    "code": "municip1832",
+    "slogan": "Skaperglede mellom smul sjø og evig snø"
+  },
+  {
+    "code": "municip3326",
+    "slogan": "Natur, kultur og livskvalitet"
+  },
+  {
+    "code": "municip1515",
+    "slogan": "Ei båtlengd føre"
+  },
+  {
+    "code": "municip5056",
+    "slogan": "Hitra – når du vil!"
+  },
+  {
+    "code": "municip4024",
+    "slogan": "Bygder med fortid og framtid"
+  },
+  {
+    "code": "municip1133",
+    "slogan": "Hjelmeland naturlegvis"
+  },
+  {
+    "code": "municip3330",
+    "slogan": "Nasjonalparkkommunen"
+  },
+  {
+    "code": "municip3310",
+    "slogan": "Eventyrlig fortid – eventyrlig fremtid"
+  },
+  {
+    "code": "municip5026",
+    "slogan": "Mulighetenes kommune"
+  },
+  {
+    "code": "municip3901",
+    "slogan": "Et regionalt senter for kunnskap og opplevelser"
+  },
+  {
+    "code": "municip4637",
+    "slogan": "Inkluderande og attraktiv"
+  },
+  {
+    "code": "municip4638",
+    "slogan": "Eld Kraft Vatn"
+  },
+  {
+    "code": "municip5046",
+    "slogan": "Fly så høyt du vil med begge beina på jorda"
+  },
+  {
+    "code": "municip1119",
+    "slogan": "Me løfter i lag"
+  },
+  {
+    "code": "municip5514",
+    "slogan": "Hvor alt er mulig"
+  },
+  {
+    "code": "municip5053",
+    "slogan": "Best i lag"
+  },
+  {
+    "code": "municip3118",
+    "slogan": "På kornet"
+  },
+  {
+    "code": "municip4218",
+    "slogan": "Et godt sted å bo"
+  },
+  {
+    "code": "municip3236",
+    "slogan": "Fra Rock til Rullator"
+  },
+  {
+    "code": "municip5610",
+    "slogan": "Den samiske pulsåren – bygda der kulturer møtes"
+  },
+  {
+    "code": "municip5534",
+    "slogan": "Et levende øyrike"
+  },
+  {
+    "code": "municip1149",
+    "slogan": "Sammen om fremtidens Karmøy"
+  },
+  {
+    "code": "municip5612",
+    "slogan": "Veiviseren i Sápmi"
+  },
+  {
+    "code": "municip1120",
+    "slogan": "Med blikk for alle"
+  },
+  {
+    "code": "municip4014",
+    "slogan": "Perlen blant kystbyene"
+  },
+  {
+    "code": "municip4204",
+    "slogan": "En by for alle"
+  },
+  {
+    "code": "municip1505",
+    "slogan": "I medvind uansett vær"
+  },
+  {
+    "code": "municip3318",
+    "slogan": "Vertskap i verdensklasse"
+  },
+  {
+    "code": "municip4622",
+    "slogan": "Framtida er her"
+  },
+  {
+    "code": "municip4227",
+    "slogan": "Vakker, vennlig og vågal"
+  },
+  {
+    "code": "municip4617",
+    "slogan": "Fellesskap og trivsel, utvikling og vekst"
+  },
+  {
+    "code": "municip5546",
+    "slogan": "Naturpærle på 70 grader nord"
+  },
+  {
+    "code": "municip3909",
+    "slogan": "Der det gode livet lever"
+  },
+  {
+    "code": "municip5624",
+    "slogan": "Europas nordligste fastland – Norges vakreste havklippe"
+  },
+  {
+    "code": "municip1822",
+    "slogan": "Muligheter på land og på vann"
+  },
+  {
+    "code": "municip5037",
+    "slogan": "Triveligst i Trøndelag"
+  },
+  {
+    "code": "municip3312",
+    "slogan": "Grønne Lier for alle innbyggere"
+  },
+  {
+    "code": "municip5042",
+    "slogan": "Det gode vertskap"
+  },
+  {
+    "code": "municip3405",
+    "slogan": "Opplevelser. Slik du vil ha dem"
+  },
+  {
+    "code": "municip4215",
+    "slogan": "Vi tenker helhetlig"
+  },
+  {
+    "code": "municip4205",
+    "slogan": "På lag med framtida"
+  },
+  {
+    "code": "municip3434",
+    "slogan": "Kom til Lom"
+  },
+  {
+    "code": "municip5614",
+    "slogan": "Dra på Lopphavet – Et hav av muligheter"
+  },
+  {
+    "code": "municip3234",
+    "slogan": "Nær naturen – Nær byen"
+  },
+  {
+    "code": "municip1834",
+    "slogan": "Liv laga"
+  },
+  {
+    "code": "municip4225",
+    "slogan": "Vi vil – vi våger"
+  },
+  {
+    "code": "municip5536",
+    "slogan": "Alpekommunen i nord"
+  },
+  {
+    "code": "municip1851",
+    "slogan": "Bygda som sykler"
+  },
+  {
+    "code": "municip3412",
+    "slogan": "Midtpunkt med mangfold"
+  },
+  {
+    "code": "municip5031",
+    "slogan": "Åpen, nyskapende og samhandlende"
+  },
+  {
+    "code": "municip3122",
+    "slogan": "Mulighetene er mange"
+  },
+  {
+    "code": "municip4634",
+    "slogan": "Ein kommune me er stolte av"
+  },
+  {
+    "code": "municip5028",
+    "slogan": "Melhus er en mangfoldig kommune der det skal være mulig å være modig"
+  },
+  {
+    "code": "municip1837",
+    "slogan": "Raus og kraftfull"
+  },
+  {
+    "code": "municip5034",
+    "slogan": "Mulighetene er mange"
+  },
+  {
+    "code": "municip5027",
+    "slogan": "Der vi møtes"
+  },
+  {
+    "code": "municip4629",
+    "slogan": "Liten kommune – Stor kraft!"
+  },
+  {
+    "code": "municip3316",
+    "slogan": "Vi strekker oss lenger"
+  },
+  {
+    "code": "municip1506",
+    "slogan": "Vi strekker oss langt!"
+  },
+  {
+    "code": "municip3103",
+    "slogan": "Ja vi elsker Moss"
+  },
+  {
+    "code": "municip5524",
+    "slogan": "Mulighetslandet"
+  },
+  {
+    "code": "municip5618",
+    "slogan": "Kystens perle"
+  },
+  {
+    "code": "municip5007",
+    "slogan": "Et godt sted å leve"
+  },
+  {
+    "code": "municip5044",
+    "slogan": "Toppen i Namdalen!"
+  },
+  {
+    "code": "municip3238",
+    "slogan": "Ei grønn bygd i vekst"
+  },
+  {
+    "code": "municip1806",
+    "slogan": "Narvik inspirerer!"
+  },
+  {
+    "code": "municip3212",
+    "slogan": "Sammen skaper vi det gode livet"
+  },
+  {
+    "code": "municip5636",
+    "slogan": "En sjøsamisk kommune"
+  },
+  {
+    "code": "municip3232",
+    "slogan": "Der storby møter marka"
+  },
+  {
+    "code": "municip3451",
+    "slogan": "Regionsenteret i Valdres"
+  },
+  {
+    "code": "municip3436",
+    "slogan": "Det attraktive midtpunktet i Gudbrandsdalen"
+  },
+  {
+    "code": "municip3414",
+    "slogan": "En servicekommune"
+  },
+  {
+    "code": "municip4005",
+    "slogan": "Bluesbyen"
+  },
+  {
+    "code": "municip5021",
+    "slogan": "Det gode liv i ei attraktiv fjellbygd"
+  },
+  {
+    "code": "municip5059",
+    "slogan": "Modig – klok – nær"
+  },
+  {
+    "code": "municip5020",
+    "slogan": "Et Norge i miniatyr"
+  },
+  {
+    "code": "municip0301",
+    "slogan": "Unanimiter et constanter"
+  },
+  {
+    "code": "municip5047",
+    "slogan": "Positiv, frisk og framsynt"
+  },
+  {
+    "code": "municip4001",
+    "slogan": "Sammen om Porsgrunn"
+  },
+  {
+    "code": "municip3120",
+    "slogan": "Den trivelige kommune"
+  },
+  {
+    "code": "municip1127",
+    "slogan": "Sammen skaper vi den grønne landsbyen"
+  },
+  {
+    "code": "municip1539",
+    "slogan": "Verdens beste kommune for naturglade mennesker"
+  },
+  {
+    "code": "municip3424",
+    "slogan": "Åpenhet – raushet – engasjement"
+  },
+  {
+    "code": "municip5061",
+    "slogan": "Porten til Trollheimen"
+  },
+  {
+    "code": "municip3439",
+    "slogan": "Det er lov å lykkes"
+  },
+  {
+    "code": "municip3305",
+    "slogan": "Nærmest det meste"
+  },
+  {
+    "code": "municip3411",
+    "slogan": "Midt i væla"
+  },
+  {
+    "code": "municip4201",
+    "slogan": "Den hvite by ved Skagerak"
+  },
+  {
+    "code": "municip3224",
+    "slogan": "Trivselskommunen med nærhet til Østmarka og Øyeren"
+  },
+  {
+    "code": "municip1836",
+    "slogan": "Kystfolket under polarsirkelen"
+  },
+  {
+    "code": "municip5025",
+    "slogan": "Pulsen i fjellet"
+  },
+  {
+    "code": "municip3112",
+    "slogan": "Bygda mellom byene"
+  },
+  {
+    "code": "municip5522",
+    "slogan": "Sprenger grenser"
+  },
+  {
+    "code": "municip1840",
+    "slogan": "Imøtekommende, løsningsfokusert og ansvarlig"
+  },
+  {
+    "code": "municip4623",
+    "slogan": "Der du vil leva og bu"
+  },
+  {
+    "code": "municip1514",
+    "slogan": "Utanfor allfarveg – heldigvis"
+  },
+  {
+    "code": "municip3907",
+    "slogan": "Sammen framover"
+  },
+  {
+    "code": "municip5032",
+    "slogan": "Et lykkeland"
+  },
+  {
+    "code": "municip5530",
+    "slogan": "Raus, framoverlent, bærekraftig"
+  },
+  {
+    "code": "municip3332",
+    "slogan": "Kunstnerdalen"
+  },
+  {
+    "code": "municip4010",
+    "slogan": "Den gode bostedskommunen"
+  },
+  {
+    "code": "municip4228",
+    "slogan": "Meir enn ryper"
+  },
+  {
+    "code": "municip5029",
+    "slogan": "Aktiv og attraktiv – sammen"
+  },
+  {
+    "code": "municip4003",
+    "slogan": "Den gode og inkluderende møteplass"
+  },
+  {
+    "code": "municip3116",
+    "slogan": "Klart vi kan"
+  },
+  {
+    "code": "municip5542",
+    "slogan": "Kystbyen i Nord-Troms"
+  },
+  {
+    "code": "municip3433",
+    "slogan": "Vekst og styrke"
+  },
+  {
+    "code": "municip1573",
+    "slogan": "Øy i et hav av muligheter"
+  },
+  {
+    "code": "municip1111",
+    "slogan": "Det gode liv i Sokndal"
+  },
+  {
+    "code": "municip1103",
+    "slogan": "Vi bygger fellesskap"
+  },
+  {
+    "code": "municip1848",
+    "slogan": "Kyst som gir lyst"
+  },
+  {
+    "code": "municip5006",
+    "slogan": "Åpen, lys og glad"
+  },
+  {
+    "code": "municip5035",
+    "slogan": "Et godt valg for framtida"
+  },
+  {
+    "code": "municip3423",
+    "slogan": "Midt i Østerdalen"
+  },
+  {
+    "code": "municip4614",
+    "slogan": "Liten by for det heilt store"
+  },
+  {
+    "code": "municip5538",
+    "slogan": "Mangfold styrker"
+  },
+  {
+    "code": "municip1563",
+    "slogan": "Vill og vakker"
+  },
+  {
+    "code": "municip4612",
+    "slogan": "Sveio, midt i leio"
+  },
+  {
+    "code": "municip1528",
+    "slogan": "Skaparkraft"
+  },
+  {
+    "code": "municip3447",
+    "slogan": "Levende og landlig ved Randsfjorden"
+  },
+  {
+    "code": "municip3449",
+    "slogan": "Først i Valdres"
+  },
+  {
+    "code": "municip3438",
+    "slogan": "Dalernes blomme"
+  },
+  {
+    "code": "municip3415",
+    "slogan": "Nærmere enn du tror"
+  },
+  {
+    "code": "municip5605",
+    "slogan": "En grensesprengende kommune"
+  },
+  {
+    "code": "municip1845",
+    "slogan": "Fjell møter fjord"
+  },
+  {
+    "code": "municip1121",
+    "slogan": "Me skal gjera kvarandre gode"
+  },
+  {
+    "code": "municip1560",
+    "slogan": "Økokommunen, bedre løsninger for mennesker og miljø"
+  },
+  {
+    "code": "municip3426",
+    "slogan": "Kommune med tæl"
+  },
+  {
+    "code": "municip3421",
+    "slogan": "Stavtaket foran"
+  },
+  {
+    "code": "municip4213",
+    "slogan": "Tiden på din side"
+  },
+  {
+    "code": "municip3427",
+    "slogan": "Kjem'n te Tynset så trivs'n"
+  },
+  {
+    "code": "municip4616",
+    "slogan": "Gudeøya Tysnes, framtid på historisk grunn"
+  },
+  {
+    "code": "municip3905",
+    "slogan": "Der barn ler"
+  },
+  {
+    "code": "municip4618",
+    "slogan": "Noregs frukthage"
+  },
+  {
+    "code": "municip1516",
+    "slogan": "Der baug bryt båre"
+  },
+  {
+    "code": "municip4620",
+    "slogan": "Perla i Hardanger"
+  },
+  {
+    "code": "municip1151",
+    "slogan": "Utsira gir energi"
+  },
+  {
+    "code": "municip5607",
+    "slogan": "Kvenhovedstaden"
+  },
+  {
+    "code": "municip4628",
+    "slogan": "Bynært bygdeliv"
+  },
+  {
+    "code": "municip4221",
+    "slogan": "Gjestfri for nye tankar"
+  },
+  {
+    "code": "municip3454",
+    "slogan": "Vilt og vakkert"
+  },
+  {
+    "code": "municip1511",
+    "slogan": "Ein grunn til å smile"
+  },
+  {
+    "code": "municip5634",
+    "slogan": "Cedant tenebræ Soli"
+  },
+  {
+    "code": "municip1824",
+    "slogan": "Et steg foran"
+  },
+  {
+    "code": "municip4212",
+    "slogan": "Levende og inkluderende"
+  },
+  {
+    "code": "municip5038",
+    "slogan": "Sterk fortid – stolt framtid"
+  },
+  {
+    "code": "municip1535",
+    "slogan": "Midt i blinken!"
+  },
+  {
+    "code": "municip3452",
+    "slogan": "Heilt naturleg – ekta vare"
+  },
+  {
+    "code": "municip3443",
+    "slogan": "Trygghet, trivsel og utvikling"
+  },
+  {
+    "code": "municip1160",
+    "slogan": "Vital og sentral"
+  },
+  {
+    "code": "municip3435",
+    "slogan": "Våken og Vågal i Vågå"
+  },
+  {
+    "code": "municip3419",
+    "slogan": "Et gir ekstra"
+  },
+  {
+    "code": "municip1520",
+    "slogan": "Hjartet av Sunnmørsalpane"
+  },
+  {
+    "code": "municip3314",
+    "slogan": "Sammen skaper vi et livskraftig Øvre Eiker"
+  },
+  {
+    "code": "municip3453",
+    "slogan": "Rein naturglede!"
+  },
+  {
+    "code": "municip5058",
+    "slogan": "Kom til Åfjord, da vel!"
+  },
+  {
+    "code": "municip3328",
+    "slogan": "Kulturkommunen"
+  },
+  {
+    "code": "municip4217",
+    "slogan": "Bygda for alle"
+  },
+  {
+    "code": "municip3422",
+    "slogan": "Vilje til vekst"
+  },
+  {
+    "code": "municip4643",
+    "slogan": "Ein god kommune å bu, leva og arbeide i"
+  },
+  {
+    "code": "municip3218",
+    "slogan": "Miljø, mangfold og muligheter"
+  },
+  {
+    "code": "municip4224",
+    "slogan": "Ei positiv kraft"
+  },
+  {
+    "code": "municip3418",
+    "slogan": "Inkluderende og miljøbevist"
+  }
+]

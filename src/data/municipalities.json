@@ -1,0 +1,2858 @@
+[
+  {
+    "code": "municip1820",
+    "longitude": 12.5550553369368,
+    "latitude": 65.9471631918439,
+    "name": "Alstahaug",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip5601",
+    "longitude": 23.275849393773,
+    "latitude": 69.9440297592027,
+    "name": "Alta",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip3428",
+    "longitude": 10.5128808517758,
+    "latitude": 62.068044929745,
+    "name": "Alvdal",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip4631",
+    "longitude": 5.31685685799793,
+    "latitude": 60.6878353783229,
+    "name": "Alver",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1871",
+    "longitude": 15.7921568072612,
+    "latitude": 69.1091380791965,
+    "name": "Andøy",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip3124",
+    "longitude": 11.6988926089256,
+    "latitude": 59.2143974075664,
+    "name": "Aremark",
+    "countyCode": "31",
+    "county": "Østfold"
+  },
+  {
+    "code": "municip4203",
+    "longitude": 8.74902221372726,
+    "latitude": 58.4956539461056,
+    "name": "Arendal",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip3203",
+    "longitude": 10.460359634593,
+    "latitude": 59.6991007640846,
+    "name": "Asker",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip4645",
+    "longitude": 5.23674558041574,
+    "latitude": 61.4111512821782,
+    "name": "Askvoll",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip4627",
+    "longitude": 5.14957534164754,
+    "latitude": 60.4680111257131,
+    "name": "Askøy",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1547",
+    "longitude": 6.87108533519798,
+    "latitude": 62.8202471389041,
+    "name": "Aukra",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip1576",
+    "longitude": 8.71683979439244,
+    "latitude": 63.2916020063324,
+    "name": "Aure",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip4641",
+    "longitude": 7.24423653758367,
+    "latitude": 60.8573874098853,
+    "name": "Aurland",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip3226",
+    "longitude": 11.613606322571,
+    "latitude": 59.8188140674562,
+    "name": "Aurskog-Høland",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip4625",
+    "longitude": 5.24311485571077,
+    "latitude": 60.0496147119574,
+    "name": "Austevoll",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip4632",
+    "longitude": 4.92305786952428,
+    "latitude": 60.7688271734606,
+    "name": "Austrheim",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1554",
+    "longitude": 7.55563848112206,
+    "latitude": 63.0135211049338,
+    "name": "Averøy",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip5532",
+    "longitude": 19.2594924867061,
+    "latitude": 69.2451962830562,
+    "name": "Balsfjord",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip4012",
+    "longitude": 9.52838625388817,
+    "latitude": 59.0128893741745,
+    "name": "Bamble",
+    "countyCode": "40",
+    "county": "Telemark"
+  },
+  {
+    "code": "municip5520",
+    "longitude": 18.8969685953636,
+    "latitude": 68.6640372071565,
+    "name": "Bardu",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip1839",
+    "longitude": 14.6569455300546,
+    "latitude": 66.8859323031592,
+    "name": "Beiarn",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip4601",
+    "longitude": 5.39046214644439,
+    "latitude": 60.3618994341146,
+    "name": "Bergen",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip5630",
+    "longitude": 29.0440988073225,
+    "latitude": 70.6792985127914,
+    "name": "Berlevåg",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip1811",
+    "longitude": 12.7149278584492,
+    "latitude": 65.0833408664806,
+    "name": "Bindal",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip4216",
+    "longitude": 8.19792725438927,
+    "latitude": 58.4466499932854,
+    "name": "Birkenes",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip1114",
+    "longitude": 6.19659501679567,
+    "latitude": 58.6623999706218,
+    "name": "Bjerkreim",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip4624",
+    "longitude": 5.776955522911,
+    "latitude": 60.2149333943367,
+    "name": "Bjørnafjorden",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1804",
+    "longitude": 14.9108124021159,
+    "latitude": 67.1260765564187,
+    "name": "Bodø",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip1145",
+    "longitude": 5.42048922822861,
+    "latitude": 59.2016307737205,
+    "name": "Bokn",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip4648",
+    "longitude": 5.43730549033079,
+    "latitude": 61.7911112405927,
+    "name": "Bremanger",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1813",
+    "longitude": 12.706635465996,
+    "latitude": 65.4046932602891,
+    "name": "Brønnøy",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip4220",
+    "longitude": 7.65374565187681,
+    "latitude": 58.8871019986732,
+    "name": "Bygland",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip4222",
+    "longitude": 7.20232035392756,
+    "latitude": 59.4393827337145,
+    "name": "Bykle",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip5632",
+    "longitude": 29.9427739416308,
+    "latitude": 70.4976287627054,
+    "name": "Båtsfjord",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip3201",
+    "longitude": 10.4927610407993,
+    "latitude": 59.9430566450618,
+    "name": "Bærum",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip1867",
+    "longitude": 14.6134080457642,
+    "latitude": 68.7106720720087,
+    "name": "Bø",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip4613",
+    "longitude": 5.21759186730056,
+    "latitude": 59.735603827615,
+    "name": "Bømlo",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip5628",
+    "longitude": 27.6237185269691,
+    "latitude": 70.2141592344284,
+    "name": "Deatnu-Tana",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip3431",
+    "longitude": 9.46225425630851,
+    "latitude": 62.0755464257915,
+    "name": "Dovre",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip3301",
+    "longitude": 10.1408903911257,
+    "latitude": 59.716063169146,
+    "name": "Drammen",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip4016",
+    "longitude": 8.97575428142708,
+    "latitude": 59.1022302762454,
+    "name": "Drangedal",
+    "countyCode": "40",
+    "county": "Telemark"
+  },
+  {
+    "code": "municip5528",
+    "longitude": 17.7473546982811,
+    "latitude": 69.0320089417176,
+    "name": "Dyrøy",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip1827",
+    "longitude": 12.5062210591515,
+    "latitude": 66.1055380903235,
+    "name": "Dønna",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip4619",
+    "longitude": 7.3613640118035,
+    "latitude": 60.3673983790725,
+    "name": "Eidfjord",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip3416",
+    "longitude": 12.0655163352988,
+    "latitude": 59.9966510491602,
+    "name": "Eidskog",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip3240",
+    "longitude": 11.2278194615069,
+    "latitude": 60.3919135500541,
+    "name": "Eidsvoll",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip1101",
+    "longitude": 6.1541802277135,
+    "latitude": 58.5064976026795,
+    "name": "Eigersund",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip3420",
+    "longitude": 11.7355255760469,
+    "latitude": 60.9571950135218,
+    "name": "Elverum",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip3220",
+    "longitude": 11.1050344447031,
+    "latitude": 59.7642470283348,
+    "name": "Enebakk",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip3425",
+    "longitude": 11.9507783916268,
+    "latitude": 61.980608563377,
+    "name": "Engerdal",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip4611",
+    "longitude": 6.19338069023621,
+    "latitude": 59.7756657114134,
+    "name": "Etne",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip3450",
+    "longitude": 9.63855938258889,
+    "latitude": 60.9743731868625,
+    "name": "Etnedal",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip1853",
+    "longitude": 16.9719522326882,
+    "latitude": 68.5130718440602,
+    "name": "Evenes",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip4219",
+    "longitude": 7.76246076610397,
+    "latitude": 58.580750541915,
+    "name": "Evje og Hornnes",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip4206",
+    "longitude": 6.73513224386171,
+    "latitude": 58.1449109198068,
+    "name": "Farsund",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip1841",
+    "longitude": 15.8067259092951,
+    "latitude": 67.2201347712905,
+    "name": "Fauske-Fuosko",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip4633",
+    "longitude": 4.72440387429029,
+    "latitude": 60.7706570127387,
+    "name": "Fedje",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip4615",
+    "longitude": 5.36843808902098,
+    "latitude": 59.9032635899927,
+    "name": "Fitjar",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip4646",
+    "longitude": 5.42198559071194,
+    "latitude": 61.2822547357387,
+    "name": "Fjaler",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1578",
+    "longitude": 7.38804740395319,
+    "latitude": 62.288279852554,
+    "name": "Fjord",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip1859",
+    "longitude": 13.3170299487286,
+    "latitude": 68.079160053364,
+    "name": "Flakstad",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip5049",
+    "longitude": 10.8776573703812,
+    "latitude": 64.421248612262,
+    "name": "Flatanger",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip4207",
+    "longitude": 6.69754867767525,
+    "latitude": 58.3838018463347,
+    "name": "Flekkefjord",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip3334",
+    "longitude": 9.49344127849097,
+    "latitude": 59.8473975645879,
+    "name": "Flesberg",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip3320",
+    "longitude": 9.5015579899796,
+    "latitude": 60.4173072449032,
+    "name": "Flå",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip3429",
+    "longitude": 10.0196713404932,
+    "latitude": 62.1738825992287,
+    "name": "Folldal",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip3107",
+    "longitude": 10.9337988112452,
+    "latitude": 59.2311728622681,
+    "name": "Fredrikstad",
+    "countyCode": "31",
+    "county": "Østfold"
+  },
+  {
+    "code": "municip3214",
+    "longitude": 10.6656629855187,
+    "latitude": 59.7066262470547,
+    "name": "Frogn",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip4214",
+    "longitude": 8.41940491894671,
+    "latitude": 58.5971463363002,
+    "name": "Froland",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip5036",
+    "longitude": 10.7910495269056,
+    "latitude": 63.6052724455726,
+    "name": "Frosta",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip5014",
+    "longitude": 8.64411830614487,
+    "latitude": 63.7123550958322,
+    "name": "Frøya",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip4032",
+    "longitude": 8.0571345937644,
+    "latitude": 59.1590210312688,
+    "name": "Fyresdal",
+    "countyCode": "40",
+    "county": "Telemark"
+  },
+  {
+    "code": "municip3911",
+    "longitude": 10.4080466682844,
+    "latitude": 59.2092807894597,
+    "name": "Færder",
+    "countyCode": "39",
+    "county": "Vestfold"
+  },
+  {
+    "code": "municip5626",
+    "longitude": 27.8963697405378,
+    "latitude": 70.7923506617659,
+    "name": "Gamvik",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip3441",
+    "longitude": 9.85751803825281,
+    "latitude": 61.2717446399936,
+    "name": "Gausdal",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip1838",
+    "longitude": 14.124779978949,
+    "latitude": 66.92655589987,
+    "name": "Gildeskål",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip1532",
+    "longitude": 6.08459709606515,
+    "latitude": 62.5603505935762,
+    "name": "Giske",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip1557",
+    "longitude": 7.82540856364272,
+    "latitude": 62.8903284295324,
+    "name": "Gjemnes",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip3230",
+    "longitude": 11.0075680959299,
+    "latitude": 60.0822472182541,
+    "name": "Gjerdrum",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip4211",
+    "longitude": 8.97738275447747,
+    "latitude": 58.8911121176368,
+    "name": "Gjerstad",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip1122",
+    "longitude": 6.24885811862993,
+    "latitude": 58.81038992681,
+    "name": "Gjesdal",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip3407",
+    "longitude": 10.4720451578527,
+    "latitude": 60.886976912436,
+    "name": "Gjøvik",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip4650",
+    "longitude": 6.16033010659971,
+    "latitude": 61.7192892335952,
+    "name": "Gloppen",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip3324",
+    "longitude": 8.99935795673934,
+    "latitude": 60.7435201494128,
+    "name": "Gol",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip3446",
+    "longitude": 10.5121253284522,
+    "latitude": 60.4311281625621,
+    "name": "Gran",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip1825",
+    "longitude": 13.4483625631889,
+    "latitude": 65.4000165530363,
+    "name": "Grane",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip5516",
+    "longitude": 17.5224502787792,
+    "latitude": 68.6875959900536,
+    "name": "Gratangen",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip4202",
+    "longitude": 8.48517711314384,
+    "latitude": 58.3783714430471,
+    "name": "Grimstad",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip5045",
+    "longitude": 12.5870779657394,
+    "latitude": 64.5135975563769,
+    "name": "Grong",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip3417",
+    "longitude": 12.220414359919,
+    "latitude": 60.4423400268804,
+    "name": "Grue",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip4635",
+    "longitude": 5.28258008739195,
+    "latitude": 60.9802448521957,
+    "name": "Gulen",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip5612",
+    "longitude": 23.5552375044807,
+    "latitude": 69.1316575169366,
+    "name": "Guovdageaidnu-Kautokeino",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip5540",
+    "longitude": 20.7768520392465,
+    "latitude": 69.4616233812877,
+    "name": "Gáivuotna-Kåfjord-Kaivuono",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip1866",
+    "longitude": 14.8678453855741,
+    "latitude": 68.4013222734525,
+    "name": "Hadsel",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip3101",
+    "longitude": 11.5016994308049,
+    "latitude": 59.0864201623047,
+    "name": "Halden",
+    "countyCode": "31",
+    "county": "Østfold"
+  },
+  {
+    "code": "municip3403",
+    "longitude": 11.1409380520915,
+    "latitude": 60.9615695107951,
+    "name": "Hamar",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip1875",
+    "longitude": 16.1954627664424,
+    "latitude": 67.9021201655753,
+    "name": "Hamarøy",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip5603",
+    "longitude": 24.2384358833306,
+    "latitude": 70.4044663563826,
+    "name": "Hammerfest",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip1580",
+    "longitude": 6.52254212910888,
+    "latitude": 62.5741071043019,
+    "name": "Haram",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip1517",
+    "longitude": 5.98316255601207,
+    "latitude": 62.3521406020893,
+    "name": "Hareid",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip5503",
+    "longitude": 16.4332419620245,
+    "latitude": 68.7339645255406,
+    "name": "Harstad",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip5616",
+    "longitude": 22.4587245289693,
+    "latitude": 70.6045899871967,
+    "name": "Hasvik",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip1826",
+    "longitude": 14.1364234876421,
+    "latitude": 65.5054259388124,
+    "name": "Hattfjelldal",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip1106",
+    "longitude": 5.30309341735558,
+    "latitude": 59.4469062736477,
+    "name": "Haugesund",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip5055",
+    "longitude": 8.88971454659712,
+    "latitude": 63.2268534106314,
+    "name": "Heim",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip1832",
+    "longitude": 14.0660926670092,
+    "latitude": 65.9999828113719,
+    "name": "Hemnes",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip3326",
+    "longitude": 8.47058402276918,
+    "latitude": 60.9110606232704,
+    "name": "Hemsedal",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip1515",
+    "longitude": 5.718691304655,
+    "latitude": 62.2666073449117,
+    "name": "Herøy (Møre og Romsdal)",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip1818",
+    "longitude": 12.3171484111105,
+    "latitude": 65.9972701719428,
+    "name": "Herøy (Nordland)",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip5056",
+    "longitude": 8.71935725572189,
+    "latitude": 63.534699759504,
+    "name": "Hitra",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip4024",
+    "longitude": 8.70582104549823,
+    "latitude": 59.7024397368292,
+    "name": "Hjartdal",
+    "countyCode": "40",
+    "county": "Telemark"
+  },
+  {
+    "code": "municip1133",
+    "longitude": 6.46747161850585,
+    "latitude": 59.2218542029483,
+    "name": "Hjelmeland",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip3330",
+    "longitude": 8.01101220958459,
+    "latitude": 60.5706751425148,
+    "name": "Hol",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip3310",
+    "longitude": 10.2936123207331,
+    "latitude": 60.0422090074607,
+    "name": "Hole",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip3903",
+    "longitude": 10.1595712338763,
+    "latitude": 59.5651821538624,
+    "name": "Holmestrand",
+    "countyCode": "39",
+    "county": "Vestfold"
+  },
+  {
+    "code": "municip5026",
+    "longitude": 11.2475351699255,
+    "latitude": 62.8513245980631,
+    "name": "Holtålen",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip3901",
+    "longitude": 10.4237754561653,
+    "latitude": 59.40110891564,
+    "name": "Horten",
+    "countyCode": "39",
+    "county": "Vestfold"
+  },
+  {
+    "code": "municip3242",
+    "longitude": 10.9525660233945,
+    "latitude": 60.4285350145669,
+    "name": "Hurdal",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip1579",
+    "longitude": 7.23037230382361,
+    "latitude": 62.8865896382717,
+    "name": "Hustadvika",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip3110",
+    "longitude": 11.0244397597946,
+    "latitude": 59.0557158777249,
+    "name": "Hvaler",
+    "countyCode": "31",
+    "county": "Østfold"
+  },
+  {
+    "code": "municip4637",
+    "longitude": 5.28091664179754,
+    "latitude": 61.1863541565369,
+    "name": "Hyllestad",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1119",
+    "longitude": 5.73608211194222,
+    "latitude": 58.5988275155901,
+    "name": "Hå",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip4226",
+    "longitude": 7.20232797815029,
+    "latitude": 58.4747854955671,
+    "name": "Hægebostad",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip4638",
+    "longitude": 5.96344049681852,
+    "latitude": 61.2040350678507,
+    "name": "Høyanger",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip5046",
+    "longitude": 12.3601439886942,
+    "latitude": 64.7444570917345,
+    "name": "Høylandet",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip5514",
+    "longitude": 17.2790234416981,
+    "latitude": 68.8741934680536,
+    "name": "Ibestad",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip5053",
+    "longitude": 10.8761719243206,
+    "latitude": 63.8172594890615,
+    "name": "Inderøy",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip5054",
+    "longitude": 10.2811223980137,
+    "latitude": 63.6806293618347,
+    "name": "Indre Fosen",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip3118",
+    "longitude": 11.2180958495142,
+    "latitude": 59.5948611132379,
+    "name": "Indre Østfold",
+    "countyCode": "31",
+    "county": "Østfold"
+  },
+  {
+    "code": "municip4218",
+    "longitude": 7.94610204469458,
+    "latitude": 58.4362454151471,
+    "name": "Iveland",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip3236",
+    "longitude": 10.3932075182027,
+    "latitude": 60.2791910496837,
+    "name": "Jevnaker",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip5534",
+    "longitude": 19.2602665005253,
+    "latitude": 69.9667823156377,
+    "name": "Karlsøy",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip1149",
+    "longitude": 5.24771557188843,
+    "latitude": 59.2568478039685,
+    "name": "Karmøy",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip4602",
+    "longitude": 5.41156572933664,
+    "latitude": 61.624314051777,
+    "name": "Kinn",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1120",
+    "longitude": 5.5997430135414,
+    "latitude": 58.7656626812183,
+    "name": "Klepp",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip3303",
+    "longitude": 9.6674364361885,
+    "latitude": 59.5788307873624,
+    "name": "Kongsberg",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip3401",
+    "longitude": 12.2201718843563,
+    "latitude": 60.2183310641925,
+    "name": "Kongsvinger",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip4014",
+    "longitude": 9.31125680197756,
+    "latitude": 58.8823704931999,
+    "name": "Kragerø",
+    "countyCode": "40",
+    "county": "Telemark"
+  },
+  {
+    "code": "municip4204",
+    "longitude": 7.84905463960533,
+    "latitude": 58.1890377590782,
+    "name": "Kristiansand",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip1505",
+    "longitude": 7.79681188036635,
+    "latitude": 63.0642664151196,
+    "name": "Kristiansund",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip3318",
+    "longitude": 9.66669397642944,
+    "latitude": 60.198043058383,
+    "name": "Krødsherad",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip4622",
+    "longitude": 6.11809251240198,
+    "latitude": 60.3863448461834,
+    "name": "Kvam",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip4227",
+    "longitude": 6.97712010744075,
+    "latitude": 58.5084528918315,
+    "name": "Kvinesdal",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip4617",
+    "longitude": 6.11916944042317,
+    "latitude": 59.9738542458885,
+    "name": "Kvinnherad",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip4028",
+    "longitude": 8.49541975577778,
+    "latitude": 59.370071811591,
+    "name": "Kviteseid",
+    "countyCode": "40",
+    "county": "Telemark"
+  },
+  {
+    "code": "municip1144",
+    "longitude": 5.41247846473029,
+    "latitude": 59.0670501597273,
+    "name": "Kvitsøy",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip5510",
+    "longitude": 16.014035486213,
+    "latitude": 68.6580290745421,
+    "name": "Kvæfjord",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip5546",
+    "longitude": 22.0855019479781,
+    "latitude": 69.7913629217364,
+    "name": "Kvænangen",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip5610",
+    "longitude": 25.1376042498403,
+    "latitude": 69.4080108845979,
+    "name": "Kárášjohka-Karasjok",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip3909",
+    "longitude": 9.95572811210191,
+    "latitude": 59.2100402232215,
+    "name": "Larvik",
+    "countyCode": "39",
+    "county": "Vestfold"
+  },
+  {
+    "code": "municip5624",
+    "longitude": 26.7503024717865,
+    "latitude": 70.4752738979735,
+    "name": "Lebesby",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip1822",
+    "longitude": 13.0710053242699,
+    "latitude": 66.0932468114812,
+    "name": "Leirfjord",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip5052",
+    "longitude": 11.6215880679431,
+    "latitude": 65.0834297534939,
+    "name": "Leka",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip3432",
+    "longitude": 8.63933319069675,
+    "latitude": 62.1918905910321,
+    "name": "Lesja",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip5037",
+    "longitude": 11.2765707101916,
+    "latitude": 63.6501892376086,
+    "name": "Levanger",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip3312",
+    "longitude": 10.232031961851,
+    "latitude": 59.8633826436745,
+    "name": "Lier",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip5042",
+    "longitude": 13.6290518212875,
+    "latitude": 64.3662529252964,
+    "name": "Lierne",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip3405",
+    "longitude": 10.3876833543182,
+    "latitude": 61.1284761629564,
+    "name": "Lillehammer",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip4215",
+    "longitude": 8.2870373710573,
+    "latitude": 58.2354693530283,
+    "name": "Lillesand",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip3205",
+    "longitude": 11.2031095666398,
+    "latitude": 59.9486456110622,
+    "name": "Lillestrøm",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip4205",
+    "longitude": 7.45174301803887,
+    "latitude": 58.1846099987343,
+    "name": "Lindesnes",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip5518",
+    "longitude": 17.8100036587249,
+    "latitude": 68.7288539353592,
+    "name": "Loabák-Lavangen",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip3434",
+    "longitude": 8.48373247543763,
+    "latitude": 61.715789635344,
+    "name": "Lom",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip5614",
+    "longitude": 21.9700405755121,
+    "latitude": 70.1996943652579,
+    "name": "Loppa",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip1112",
+    "longitude": 6.47461999615026,
+    "latitude": 58.491547461301,
+    "name": "Lund",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip3234",
+    "longitude": 10.6664042447915,
+    "latitude": 60.2438387509904,
+    "name": "Lunner",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip1834",
+    "longitude": 13.135375351372,
+    "latitude": 66.3979408744935,
+    "name": "Lurøy",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip4644",
+    "longitude": 7.44746523811775,
+    "latitude": 61.5416251049697,
+    "name": "Luster",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip4225",
+    "longitude": 7.20654586950392,
+    "latitude": 58.2572274232581,
+    "name": "Lyngdal",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip5536",
+    "longitude": 20.1064058864134,
+    "latitude": 69.6799551280096,
+    "name": "Lyngen",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip4642",
+    "longitude": 7.74229571667165,
+    "latitude": 61.0417633006959,
+    "name": "Lærdal",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1851",
+    "longitude": 15.6947693634698,
+    "latitude": 68.4486712399332,
+    "name": "Lødingen",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip3222",
+    "longitude": 10.9752669574001,
+    "latitude": 59.8908371871826,
+    "name": "Lørenskog",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip3412",
+    "longitude": 11.3867916812456,
+    "latitude": 60.848969284853,
+    "name": "Løten",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip5031",
+    "longitude": 10.7492073793825,
+    "latitude": 63.373518964639,
+    "name": "Malvik",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip3122",
+    "longitude": 11.6481852368316,
+    "latitude": 59.4909196413228,
+    "name": "Marker",
+    "countyCode": "31",
+    "county": "Østfold"
+  },
+  {
+    "code": "municip4634",
+    "longitude": 5.49804786348045,
+    "latitude": 60.8665739135894,
+    "name": "Masfjorden",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip5028",
+    "longitude": 10.2693399030651,
+    "latitude": 63.1590659685781,
+    "name": "Melhus",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip1837",
+    "longitude": 13.9145381668297,
+    "latitude": 66.7597744626054,
+    "name": "Meløy",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip5034",
+    "longitude": 11.8278532197352,
+    "latitude": 63.4009473212519,
+    "name": "Meråker",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip4020",
+    "longitude": 9.13165959519967,
+    "latitude": 59.4295779013466,
+    "name": "Midt-Telemark",
+    "countyCode": "40",
+    "county": "Telemark"
+  },
+  {
+    "code": "municip5027",
+    "longitude": 10.5306760654423,
+    "latitude": 62.9020603431414,
+    "name": "Midtre Gauldal",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip4629",
+    "longitude": 5.93552498880746,
+    "latitude": 60.8887996713285,
+    "name": "Modalen",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip3316",
+    "longitude": 9.95890138896907,
+    "latitude": 59.9848733672863,
+    "name": "Modum",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip1506",
+    "longitude": 7.99386598074772,
+    "latitude": 62.6333706900731,
+    "name": "Molde",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip1874",
+    "longitude": 12.9764183667208,
+    "latitude": 67.9276199693162,
+    "name": "Moskenes",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip3103",
+    "longitude": 10.7230099212669,
+    "latitude": 59.4017673932776,
+    "name": "Moss",
+    "countyCode": "31",
+    "county": "Østfold"
+  },
+  {
+    "code": "municip5524",
+    "longitude": 19.3868982626138,
+    "latitude": 68.9121232781192,
+    "name": "Målselv",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip5618",
+    "longitude": 24.8652392176942,
+    "latitude": 70.8005545204759,
+    "name": "Måsøy",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip5007",
+    "longitude": 11.2482334662076,
+    "latitude": 64.297448579882,
+    "name": "Namsos",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip5044",
+    "longitude": 13.0054919543386,
+    "latitude": 64.8628531326406,
+    "name": "Namsskogan",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip3238",
+    "longitude": 10.9637537920975,
+    "latitude": 60.235497303446,
+    "name": "Nannestad",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip1806",
+    "longitude": 17.3403914126246,
+    "latitude": 68.2716453672416,
+    "name": "Narvik",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip3228",
+    "longitude": 11.4999769936935,
+    "latitude": 60.1387912186057,
+    "name": "Nes",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip3322",
+    "longitude": 9.06897810778099,
+    "latitude": 60.550692307668,
+    "name": "Nesbyen",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip1828",
+    "longitude": 13.1747596356723,
+    "latitude": 66.234365917998,
+    "name": "Nesna",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip3212",
+    "longitude": 10.6425631643995,
+    "latitude": 59.7882661054456,
+    "name": "Nesodden",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip4030",
+    "longitude": 8.54099949904481,
+    "latitude": 59.0571355003815,
+    "name": "Nissedal",
+    "countyCode": "40",
+    "county": "Telemark"
+  },
+  {
+    "code": "municip3232",
+    "longitude": 10.8538973373656,
+    "latitude": 60.0846966071322,
+    "name": "Nittedal",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip4018",
+    "longitude": 9.12458873156802,
+    "latitude": 59.2741220372794,
+    "name": "Nome",
+    "countyCode": "40",
+    "county": "Telemark"
+  },
+  {
+    "code": "municip3451",
+    "longitude": 9.28374234563023,
+    "latitude": 60.967843436909,
+    "name": "Nord-Aurdal",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip3436",
+    "longitude": 9.52280404646802,
+    "latitude": 61.5840431690934,
+    "name": "Nord-Fron",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip3414",
+    "longitude": 11.5809608492435,
+    "latitude": 60.437407433251,
+    "name": "Nord-Odal",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip5620",
+    "longitude": 25.7033801005796,
+    "latitude": 71.0504222350288,
+    "name": "Nordkapp",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip3207",
+    "longitude": 10.8828487897654,
+    "latitude": 59.7398046461242,
+    "name": "Nordre Follo",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip3448",
+    "longitude": 9.96914426394284,
+    "latitude": 60.9460850686308,
+    "name": "Nordre Land",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip5544",
+    "longitude": 21.5894835896796,
+    "latitude": 69.509573151202,
+    "name": "Nordreisa",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip3338",
+    "longitude": 8.45067450368184,
+    "latitude": 60.2754413931999,
+    "name": "Nore og Uvdal",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip4005",
+    "longitude": 9.15396078423973,
+    "latitude": 59.6542764638784,
+    "name": "Notodden",
+    "countyCode": "40",
+    "county": "Telemark"
+  },
+  {
+    "code": "municip5060",
+    "longitude": 11.8263955367464,
+    "latitude": 64.9342408491244,
+    "name": "Nærøysund",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip5021",
+    "longitude": 9.54050337141872,
+    "latitude": 62.5403916306017,
+    "name": "Oppdal",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip5059",
+    "longitude": 9.64852664386216,
+    "latitude": 63.2642883871277,
+    "name": "Orkland",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip3430",
+    "longitude": 11.3145179190133,
+    "latitude": 62.4435371368999,
+    "name": "Os",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip5020",
+    "longitude": 10.6609468284909,
+    "latitude": 64.2694574828099,
+    "name": "Osen",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip0301",
+    "longitude": 10.7447370024655,
+    "latitude": 59.9788230435071,
+    "name": "Oslo-Oslove",
+    "countyCode": "03",
+    "county": "Oslo"
+  },
+  {
+    "code": "municip4630",
+    "longitude": 5.5503632137573,
+    "latitude": 60.5320033904871,
+    "name": "Osterøy",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip5047",
+    "longitude": 11.9009579715713,
+    "latitude": 64.456024900245,
+    "name": "Overhalla",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip5622",
+    "longitude": 25.1185744547305,
+    "latitude": 70.1464531202874,
+    "name": "Porsanger-Porsáŋgu-Porsanki",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip4001",
+    "longitude": 9.75718745603314,
+    "latitude": 59.1219702038328,
+    "name": "Porsgrunn",
+    "countyCode": "40",
+    "county": "Telemark"
+  },
+  {
+    "code": "municip5043",
+    "longitude": 13.6430621773096,
+    "latitude": 64.9028072293227,
+    "name": "Raarvihke-Røyrvik",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip3120",
+    "longitude": 11.4167093287894,
+    "latitude": 59.370243810939,
+    "name": "Rakkestad",
+    "countyCode": "31",
+    "county": "Østfold"
+  },
+  {
+    "code": "municip1833",
+    "longitude": 14.5077822949119,
+    "latitude": 66.414413988528,
+    "name": "Rana",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip1127",
+    "longitude": 5.61223276194218,
+    "latitude": 58.9997266703127,
+    "name": "Randaberg",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip1539",
+    "longitude": 7.75659276067635,
+    "latitude": 62.4523614671463,
+    "name": "Rauma",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip3424",
+    "longitude": 11.2785229060949,
+    "latitude": 61.8188788402679,
+    "name": "Rendalen",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip5022",
+    "longitude": 9.87619464455965,
+    "latitude": 62.8095286432537,
+    "name": "Rennebu",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip5061",
+    "longitude": 9.29364035144385,
+    "latitude": 63.0326492455543,
+    "name": "Rindal",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip3439",
+    "longitude": 10.3183455659011,
+    "latitude": 61.5595461513661,
+    "name": "Ringebu",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip3305",
+    "longitude": 10.0898350892277,
+    "latitude": 60.2936805906213,
+    "name": "Ringerike",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip3411",
+    "longitude": 10.8502109726015,
+    "latitude": 60.9961355956737,
+    "name": "Ringsaker",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip4201",
+    "longitude": 9.15281732588851,
+    "latitude": 58.7543012253155,
+    "name": "Risør",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip3336",
+    "longitude": 9.21676335780663,
+    "latitude": 60.0102916046675,
+    "name": "Rollag",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip3112",
+    "longitude": 10.8637304682709,
+    "latitude": 59.3484403188251,
+    "name": "Råde",
+    "countyCode": "31",
+    "county": "Østfold"
+  },
+  {
+    "code": "municip3224",
+    "longitude": 11.0812903604513,
+    "latitude": 59.8816957914848,
+    "name": "Rælingen",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip1836",
+    "longitude": 13.4860989478293,
+    "latitude": 66.563290035664,
+    "name": "Rødøy",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip5025",
+    "longitude": 11.7298939390966,
+    "latitude": 62.5762532037738,
+    "name": "Røros",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip1856",
+    "longitude": 12.0962607922683,
+    "latitude": 67.5198132614023,
+    "name": "Røst",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip5522",
+    "longitude": 17.882695184863,
+    "latitude": 68.89197407684,
+    "name": "Salangen",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip1840",
+    "longitude": 15.5240571301585,
+    "latitude": 66.8848654577049,
+    "name": "Saltdal",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip4623",
+    "longitude": 5.79391386006463,
+    "latitude": 60.400483755621,
+    "name": "Samnanger",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1514",
+    "longitude": 5.63080780410663,
+    "latitude": 62.2307637989138,
+    "name": "Sande",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip3907",
+    "longitude": 10.1763895207498,
+    "latitude": 59.2412171053527,
+    "name": "Sandefjord",
+    "countyCode": "39",
+    "county": "Vestfold"
+  },
+  {
+    "code": "municip1108",
+    "longitude": 6.50512744620235,
+    "latitude": 59.0271722413659,
+    "name": "Sandnes",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip3105",
+    "longitude": 11.1590641129026,
+    "latitude": 59.2894431062271,
+    "name": "Sarpsborg",
+    "countyCode": "31",
+    "county": "Østfold"
+  },
+  {
+    "code": "municip1135",
+    "longitude": 6.4532123623084,
+    "latitude": 59.7050698854475,
+    "name": "Sauda",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip3437",
+    "longitude": 9.46760904559107,
+    "latitude": 61.7726838975542,
+    "name": "Sel",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip5032",
+    "longitude": 11.1334597048145,
+    "latitude": 63.200741891297,
+    "name": "Selbu",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip4022",
+    "longitude": 8.53483349977511,
+    "latitude": 59.5663243144972,
+    "name": "Seljord",
+    "countyCode": "40",
+    "county": "Telemark"
+  },
+  {
+    "code": "municip5530",
+    "longitude": 17.4726311258967,
+    "latitude": 69.3083916988324,
+    "name": "Senja",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip3332",
+    "longitude": 9.45722920912406,
+    "latitude": 60.1367231371742,
+    "name": "Sigdal",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip4010",
+    "longitude": 9.72579515303856,
+    "latitude": 59.3072013450903,
+    "name": "Siljan",
+    "countyCode": "40",
+    "county": "Telemark"
+  },
+  {
+    "code": "municip4228",
+    "longitude": 6.83872500671537,
+    "latitude": 58.8660319362075,
+    "name": "Sirdal",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip5029",
+    "longitude": 10.0337383980485,
+    "latitude": 63.2620279635456,
+    "name": "Skaun",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip4003",
+    "longitude": 9.48491611418633,
+    "latitude": 59.255160717398,
+    "name": "Skien",
+    "countyCode": "40",
+    "county": "Telemark"
+  },
+  {
+    "code": "municip3116",
+    "longitude": 11.1527169558822,
+    "latitude": 59.478963298228,
+    "name": "Skiptvet",
+    "countyCode": "31",
+    "county": "Østfold"
+  },
+  {
+    "code": "municip5542",
+    "longitude": 20.5960835059086,
+    "latitude": 70.1341100377981,
+    "name": "Skjervøy",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip3433",
+    "longitude": 7.88276919427233,
+    "latitude": 61.934820498289,
+    "name": "Skjåk",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip1573",
+    "longitude": 8.01156624113742,
+    "latitude": 63.3948242435957,
+    "name": "Smøla",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip5041",
+    "longitude": 12.6297672504942,
+    "latitude": 64.2051205757401,
+    "name": "Snåase-Snåsa",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip4640",
+    "longitude": 6.79585586923717,
+    "latitude": 61.2913991575766,
+    "name": "Sogndal",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1111",
+    "longitude": 6.3348016691278,
+    "latitude": 58.3767269205461,
+    "name": "Sokndal",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip1124",
+    "longitude": 5.61821408035957,
+    "latitude": 58.882630160784,
+    "name": "Sola",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip4636",
+    "longitude": 4.91732284442957,
+    "latitude": 61.1310130105293,
+    "name": "Solund",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1870",
+    "longitude": 15.6607400261337,
+    "latitude": 68.7166339854996,
+    "name": "Sortland-Suortá",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip4649",
+    "longitude": 5.76920656476133,
+    "latitude": 61.9742092734291,
+    "name": "Stad",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip3413",
+    "longitude": 11.3320768072399,
+    "latitude": 60.644200425161,
+    "name": "Stange",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip1103",
+    "longitude": 5.69252983765359,
+    "latitude": 58.945808815807,
+    "name": "Stavanger",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip1848",
+    "longitude": 15.289495178716,
+    "latitude": 67.822309513622,
+    "name": "Steigen",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip5006",
+    "longitude": 11.5280517496921,
+    "latitude": 64.0483150456377,
+    "name": "Steinkjer",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip5035",
+    "longitude": 11.2081228002739,
+    "latitude": 63.4639174775011,
+    "name": "Stjørdal",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip3423",
+    "longitude": 10.7817235923202,
+    "latitude": 61.5895379328648,
+    "name": "Stor-Elvdal",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip4614",
+    "longitude": 5.4583913388046,
+    "latitude": 59.8214219218602,
+    "name": "Stord",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip5538",
+    "longitude": 20.3746863138919,
+    "latitude": 69.2238318358534,
+    "name": "Storfjord-Omasvuotna-Omasvuono",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip1130",
+    "longitude": 6.06995681877984,
+    "latitude": 59.0372456134272,
+    "name": "Strand",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip1525",
+    "longitude": 6.97629536075606,
+    "latitude": 62.124328545968,
+    "name": "Stranda",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip4651",
+    "longitude": 6.91599729223521,
+    "latitude": 61.8476051418056,
+    "name": "Stryn",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1531",
+    "longitude": 6.19911450325223,
+    "latitude": 62.4222417066367,
+    "name": "Sula",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip1134",
+    "longitude": 6.60429659349687,
+    "latitude": 59.517109281693,
+    "name": "Suldal",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip1563",
+    "longitude": 8.71660488776465,
+    "latitude": 62.5851017112518,
+    "name": "Sunndal",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip4647",
+    "longitude": 6.11759439681808,
+    "latitude": 61.4718879800586,
+    "name": "Sunnfjord",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1566",
+    "longitude": 8.86212421138232,
+    "latitude": 62.9201592784497,
+    "name": "Surnadal",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip4612",
+    "longitude": 5.40333618773439,
+    "latitude": 59.5787295122596,
+    "name": "Sveio",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1528",
+    "longitude": 6.65783388810968,
+    "latitude": 62.3473329117024,
+    "name": "Sykkylven",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip1812",
+    "longitude": 12.2473366151025,
+    "latitude": 65.3340561750746,
+    "name": "Sømna",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip3447",
+    "longitude": 10.2713673194608,
+    "latitude": 60.6763758667061,
+    "name": "Søndre Land",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip3449",
+    "longitude": 9.63417620021094,
+    "latitude": 60.6789292048445,
+    "name": "Sør-Aurdal",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip3438",
+    "longitude": 9.78708429356047,
+    "latitude": 61.5369839004312,
+    "name": "Sør-Fron",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip3415",
+    "longitude": 11.7549610314779,
+    "latitude": 60.2220434393062,
+    "name": "Sør-Odal",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip5605",
+    "longitude": 29.6114752292147,
+    "latitude": 69.6193686349883,
+    "name": "Sør-Varanger",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip1845",
+    "longitude": 15.7978188146419,
+    "latitude": 67.5118199554318,
+    "name": "Sørfold",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip5526",
+    "longitude": 18.1732817126674,
+    "latitude": 69.0931263072631,
+    "name": "Sørreisa",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip1121",
+    "longitude": 5.77162425829529,
+    "latitude": 58.7062734957493,
+    "name": "Time",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip1560",
+    "longitude": 8.18072397484492,
+    "latitude": 62.9486815913562,
+    "name": "Tingvoll",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip4026",
+    "longitude": 8.55615097034344,
+    "latitude": 59.9972699877952,
+    "name": "Tinn",
+    "countyCode": "40",
+    "county": "Telemark"
+  },
+  {
+    "code": "municip5512",
+    "longitude": 16.7813139601981,
+    "latitude": 68.5731573009315,
+    "name": "Tjeldsund",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip4034",
+    "longitude": 7.91320171665563,
+    "latitude": 59.4608879917294,
+    "name": "Tokke",
+    "countyCode": "40",
+    "county": "Telemark"
+  },
+  {
+    "code": "municip3426",
+    "longitude": 11.0742412660623,
+    "latitude": 62.3564720166376,
+    "name": "Tolga",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip5501",
+    "longitude": 19.4609762287946,
+    "latitude": 69.5669807214215,
+    "name": "Tromsø",
+    "countyCode": "55",
+    "county": "Troms"
+  },
+  {
+    "code": "municip5001",
+    "longitude": 10.432692876495,
+    "latitude": 63.341906917024,
+    "name": "Trondheim",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip3421",
+    "longitude": 12.2862939788603,
+    "latitude": 61.3270756756178,
+    "name": "Trysil",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip1835",
+    "longitude": 12.0268300679862,
+    "latitude": 66.5040941189239,
+    "name": "Træna",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip4213",
+    "longitude": 8.93027143901728,
+    "latitude": 58.6388519310555,
+    "name": "Tvedestrand",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip5033",
+    "longitude": 11.8089725387387,
+    "latitude": 63.0062266913366,
+    "name": "Tydal",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip3427",
+    "longitude": 10.5355077587881,
+    "latitude": 62.4013475565667,
+    "name": "Tynset",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip4616",
+    "longitude": 5.57348746333235,
+    "latitude": 59.9907416893488,
+    "name": "Tysnes",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1146",
+    "longitude": 5.49404338818405,
+    "latitude": 59.3828416072113,
+    "name": "Tysvær",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip3905",
+    "longitude": 10.289964448231,
+    "latitude": 59.3650861432027,
+    "name": "Tønsberg",
+    "countyCode": "39",
+    "county": "Vestfold"
+  },
+  {
+    "code": "municip3209",
+    "longitude": 11.1983888305795,
+    "latitude": 60.150143972776,
+    "name": "Ullensaker",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip4618",
+    "longitude": 6.81412161199008,
+    "latitude": 60.0964033753935,
+    "name": "Ullensvang",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1516",
+    "longitude": 5.88427768416054,
+    "latitude": 62.3360098583164,
+    "name": "Ulstein",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip4620",
+    "longitude": 7.1911917235431,
+    "latitude": 60.6102098569632,
+    "name": "Ulvik",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip5636",
+    "longitude": 28.7765846965454,
+    "latitude": 70.1379056966008,
+    "name": "Unjárga-Nesseby",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip1151",
+    "longitude": 4.88604925298334,
+    "latitude": 59.3051279822136,
+    "name": "Utsira",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip5607",
+    "longitude": 29.6804656624947,
+    "latitude": 70.2310128793224,
+    "name": "Vadsø",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip4628",
+    "longitude": 5.94247365888054,
+    "latitude": 60.6833710658031,
+    "name": "Vaksdal",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip4221",
+    "longitude": 7.43309915820512,
+    "latitude": 59.1662620580752,
+    "name": "Valle",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip3454",
+    "longitude": 8.47747109051767,
+    "latitude": 61.2176474329495,
+    "name": "Vang",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip1511",
+    "longitude": 5.64645083208375,
+    "latitude": 62.0854209139949,
+    "name": "Vanylven",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip5634",
+    "longitude": 30.6342528799352,
+    "latitude": 70.3304229971209,
+    "name": "Vardø",
+    "countyCode": "56",
+    "county": "Finnmark"
+  },
+  {
+    "code": "municip1824",
+    "longitude": 13.227778087883,
+    "latitude": 65.8517398223304,
+    "name": "Vefsn",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip1815",
+    "longitude": 11.8963599070379,
+    "latitude": 65.6553589830953,
+    "name": "Vega",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip4212",
+    "longitude": 8.82499923432892,
+    "latitude": 58.7606424506427,
+    "name": "Vegårshei",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip4223",
+    "longitude": 7.83006176649273,
+    "latitude": 58.329661345301,
+    "name": "Vennesla",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip5038",
+    "longitude": 12.0138288696533,
+    "latitude": 63.7847797484424,
+    "name": "Verdal",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip3216",
+    "longitude": 10.7361898856169,
+    "latitude": 59.5668282428419,
+    "name": "Vestby",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip1535",
+    "longitude": 7.03532345840673,
+    "latitude": 62.5611139887335,
+    "name": "Vestnes",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip3452",
+    "longitude": 8.88290989114675,
+    "latitude": 61.0346193689698,
+    "name": "Vestre Slidre",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip3443",
+    "longitude": 10.6198491348588,
+    "latitude": 60.6433709791867,
+    "name": "Vestre Toten",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip1860",
+    "longitude": 13.781476036889,
+    "latitude": 68.213408520051,
+    "name": "Vestvågøy",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip1816",
+    "longitude": 12.7163923468646,
+    "latitude": 65.6372594640579,
+    "name": "Vevelstad",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip4639",
+    "longitude": 6.54325877931186,
+    "latitude": 61.0210732316854,
+    "name": "Vik",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1160",
+    "longitude": 5.80034202110943,
+    "latitude": 59.5484156556497,
+    "name": "Vindafjord",
+    "countyCode": "11",
+    "county": "Rogaland"
+  },
+  {
+    "code": "municip4036",
+    "longitude": 7.72887253900917,
+    "latitude": 59.820291269332,
+    "name": "Vinje",
+    "countyCode": "40",
+    "county": "Telemark"
+  },
+  {
+    "code": "municip1577",
+    "longitude": 6.27134087264407,
+    "latitude": 62.0536072152372,
+    "name": "Volda",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip4621",
+    "longitude": 6.46730540002037,
+    "latitude": 60.6867261899018,
+    "name": "Voss herad",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip1865",
+    "longitude": 14.5113590290723,
+    "latitude": 68.2897170959439,
+    "name": "Vågan",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip3435",
+    "longitude": 8.95345969228018,
+    "latitude": 61.6725601059295,
+    "name": "Vågå",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip3419",
+    "longitude": 11.954090002207,
+    "latitude": 60.786408294059,
+    "name": "Våler (Innlandet)",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip3114",
+    "longitude": 10.9337203804411,
+    "latitude": 59.4614034180622,
+    "name": "Våler (Østfold)",
+    "countyCode": "31",
+    "county": "Østfold"
+  },
+  {
+    "code": "municip1857",
+    "longitude": 12.6526196357705,
+    "latitude": 67.6639069994644,
+    "name": "Værøy",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip5058",
+    "longitude": 10.4122093339001,
+    "latitude": 64.0293861227836,
+    "name": "Åfjord",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip3328",
+    "longitude": 8.39093545048476,
+    "latitude": 60.7096504743211,
+    "name": "Ål",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip1508",
+    "longitude": 6.63733608273537,
+    "latitude": 62.5222391678993,
+    "name": "Ålesund",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip4217",
+    "longitude": 8.33738454292684,
+    "latitude": 58.8033314849721,
+    "name": "Åmli",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip3422",
+    "longitude": 11.4971369634782,
+    "latitude": 61.2554249691882,
+    "name": "Åmot",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip4643",
+    "longitude": 7.81778082698453,
+    "latitude": 61.2941053457873,
+    "name": "Årdal",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip3218",
+    "longitude": 10.7798379563839,
+    "latitude": 59.6784619928992,
+    "name": "Ås",
+    "countyCode": "32",
+    "county": "Akershus"
+  },
+  {
+    "code": "municip4224",
+    "longitude": 7.40264056752782,
+    "latitude": 58.6995111672423,
+    "name": "Åseral",
+    "countyCode": "42",
+    "county": "Agder"
+  },
+  {
+    "code": "municip3418",
+    "longitude": 12.1613871202639,
+    "latitude": 60.6498435121307,
+    "name": "Åsnes",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip1868",
+    "longitude": 15.0954796654529,
+    "latitude": 68.8686867715941,
+    "name": "Øksnes",
+    "countyCode": "18",
+    "county": "Nordland"
+  },
+  {
+    "code": "municip5057",
+    "longitude": 9.86676616589187,
+    "latitude": 63.7925162329614,
+    "name": "Ørland",
+    "countyCode": "50",
+    "county": "Trøndelag"
+  },
+  {
+    "code": "municip1520",
+    "longitude": 6.27332183184388,
+    "latitude": 62.2266274776691,
+    "name": "Ørsta",
+    "countyCode": "15",
+    "county": "Møre og Romsdal"
+  },
+  {
+    "code": "municip3442",
+    "longitude": 10.893103281205,
+    "latitude": 60.6109783524427,
+    "name": "Østre Toten",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip3314",
+    "longitude": 9.84977716784363,
+    "latitude": 59.7558490743485,
+    "name": "Øvre Eiker",
+    "countyCode": "33",
+    "county": "Buskerud"
+  },
+  {
+    "code": "municip3440",
+    "longitude": 10.5338428177303,
+    "latitude": 61.3202183984889,
+    "name": "Øyer",
+    "countyCode": "34",
+    "county": "Innlandet"
+  },
+  {
+    "code": "municip4626",
+    "longitude": 5.04856913151022,
+    "latitude": 60.3025693465612,
+    "name": "Øygarden",
+    "countyCode": "46",
+    "county": "Vestland"
+  },
+  {
+    "code": "municip3453",
+    "longitude": 9.09864037605058,
+    "latitude": 61.2448383975936,
+    "name": "Øystre Slidre",
+    "countyCode": "34",
+    "county": "Innlandet"
+  }
+]
