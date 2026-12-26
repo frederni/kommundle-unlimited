@@ -84,6 +84,7 @@ export function searchMunicipalities(
   query: string,
   excludedCodes: ReadonlySet<string>,
   limit = 40,
+  allowedCodes?: ReadonlySet<string>,
 ): Municipality[] {
   const normalizedQuery = normalizeMunicipalityName(query);
   if (!normalizedQuery || limit <= 0) return [];
@@ -93,6 +94,11 @@ export function searchMunicipalities(
 
   for (const entry of searchIndex) {
     if (excludedCodes.has(entry.municipality.code)) continue;
+    if (
+      allowedCodes !== undefined &&
+      !allowedCodes.has(entry.municipality.code)
+    )
+      continue;
 
     const matchesPrefix =
       entry.normalizedName.startsWith(normalizedQuery) ||

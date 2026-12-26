@@ -4,6 +4,11 @@ import { findMunicipalityByName } from "./municipalities";
 import type { Guess, Municipality } from "./types";
 
 export const MAX_TRY_COUNT = 6;
+export const FILTERED_MAX_TRY_COUNT = 3;
+
+export function getMaxTryCount(isFiltered: boolean): number {
+  return isFiltered ? FILTERED_MAX_TRY_COUNT : MAX_TRY_COUNT;
+}
 
 export type SubmitGuessResult =
   | {
@@ -36,23 +41,27 @@ export function isRoundWon(guesses: readonly Guess[]): boolean {
 export function isRoundLost(
   guesses: readonly Guess[],
   gaveUp: boolean,
+  maxTries: number = MAX_TRY_COUNT,
 ): boolean {
-  return !isRoundWon(guesses) && (gaveUp || guesses.length >= MAX_TRY_COUNT);
+  return !isRoundWon(guesses) && (gaveUp || guesses.length >= maxTries);
 }
 
 export function isRoundEnded(
   guesses: readonly Guess[],
   gaveUp: boolean,
+  maxTries: number = MAX_TRY_COUNT,
 ): boolean {
-  return isRoundWon(guesses) || isRoundLost(guesses, gaveUp);
+  return isRoundWon(guesses) || isRoundLost(guesses, gaveUp, maxTries);
 }
 
 export function applyGuess(
   deck: DeckState,
   input: string,
   target: Municipality,
+  maxTries: number = MAX_TRY_COUNT,
+  allowedCodes?: ReadonlySet<string>,
 ): ApplyGuessOutcome {
-  if (isRoundEnded(deck.guesses, deck.gaveUp)) {
+  if (isRoundEnded(deck.guesses, deck.gaveUp, maxTries)) {
     return {
       nextDeck: deck,
       result: { ok: false, error: "Runden er allerede avsluttet." },
@@ -65,6 +74,17 @@ export function applyGuess(
     return {
       nextDeck: deck,
       result: { ok: false, error: "Ukjent kommune" },
+      shouldRecordStats: false,
+    };
+  }
+
+  if (allowedCodes !== undefined && !allowedCodes.has(guessed.code)) {
+    return {
+      nextDeck: deck,
+      result: {
+        ok: false,
+        error: `${guessed.name} ligger ikke i valgte fylker`,
+      },
       shouldRecordStats: false,
     };
   }
@@ -91,7 +111,7 @@ export function applyGuess(
 
   const nextGuesses = [...deck.guesses, newGuess];
   const didWin = distance === 0;
-  const didLose = !didWin && nextGuesses.length >= MAX_TRY_COUNT;
+  const didLose = !didWin && nextGuesses.length >= maxTries;
   const shouldRecordStats = (didWin || didLose) && !deck.statsRecorded;
 
   const nextDeck: DeckState = {
@@ -112,8 +132,11 @@ export function applyGuess(
   };
 }
 
-export function applyGiveUp(deck: DeckState): ApplyGiveUpOutcome {
-  if (isRoundEnded(deck.guesses, deck.gaveUp)) {
+export function applyGiveUp(
+  deck: DeckState,
+  maxTries: number = MAX_TRY_COUNT,
+): ApplyGiveUpOutcome {
+  if (isRoundEnded(deck.guesses, deck.gaveUp, maxTries)) {
     return {
       nextDeck: deck,
       shouldRecordStats: false,

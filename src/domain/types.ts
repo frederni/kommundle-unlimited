@@ -5,6 +5,8 @@ export interface Municipality {
   name: string;
   latitude: number;
   longitude: number;
+  countyCode: string;
+  county: string;
 }
 
 export type Direction =
@@ -37,6 +39,7 @@ export interface SettingsData {
   rotationMode: boolean;
   distanceUnit: "km" | "miles";
   theme: "light" | "dark";
+  selectedCounties: string[];
 }
 
 export interface StatsData {

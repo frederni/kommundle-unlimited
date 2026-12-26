@@ -1,5 +1,10 @@
 import { useEffect, useState } from "react";
 import {
+  filterMunicipalitiesByCounties,
+  formatSelectedCounties,
+  isCountyFilterActive,
+} from "../domain/counties";
+import {
   type AppRoute,
   getRouteHash,
   QUIZ_MODES,
@@ -17,8 +22,14 @@ interface HomeHubProps {
   navigate: (route: AppRoute) => void;
 }
 
-function getQuizDetail(mode: QuizMode): string {
-  const poolSize = QUIZ_REGISTRY[mode].getPool().length;
+function getQuizDetail(
+  mode: QuizMode,
+  selectedCounties: readonly string[],
+): string {
+  const poolSize = filterMunicipalitiesByCounties(
+    QUIZ_REGISTRY[mode].getPool(),
+    selectedCounties,
+  ).length;
   if (mode === "kommunevapen") {
     return `${poolSize} norske kommuner`;
   }
@@ -34,6 +45,7 @@ export function HomeHub({
   navigate,
 }: HomeHubProps) {
   const [, setResetVersion] = useState(0);
+  const isFiltered = isCountyFilterActive(settingsData.selectedCounties);
 
   useEffect(() => {
     document.title = "Kommundle Unlimited";
@@ -73,6 +85,22 @@ export function HomeHub({
           </button>
         </header>
 
+        {isFiltered && (
+          <div className="mb-4 px-3 py-2 border border-slate-300 dark:border-slate-700 flex items-center justify-between gap-2 text-xs text-slate-600 dark:text-slate-300">
+            <span className="truncate">
+              Fylkesfilter:{" "}
+              {formatSelectedCounties(settingsData.selectedCounties)}
+            </span>
+            <button
+              type="button"
+              onClick={() => updateSettings({ selectedCounties: [] })}
+              className="underline hover:text-slate-900 dark:hover:text-white shrink-0 cursor-pointer"
+            >
+              Fjern filter
+            </button>
+          </div>
+        )}
+
         <main className="space-y-3 flex-1">
           {QUIZ_MODES.map((mode) => {
             const config = QUIZ_REGISTRY[mode];
@@ -90,7 +118,7 @@ export function HomeHub({
                 <div>
                   <div className="text-lg font-bold">{config.homeTitle}</div>
                   <div className="text-sm text-slate-600 dark:text-slate-400">
-                    {getQuizDetail(mode)}
+                    {getQuizDetail(mode, settingsData.selectedCounties)}
                     {stats.played > 0 && ` · ${stats.played} spilt`}
                   </div>
                 </div>

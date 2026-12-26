@@ -3,6 +3,8 @@ import { createInitialDeck } from "./deck";
 import {
   applyGiveUp,
   applyGuess,
+  FILTERED_MAX_TRY_COUNT,
+  getMaxTryCount,
   isRoundEnded,
   isRoundLost,
   isRoundWon,
@@ -154,5 +156,55 @@ describe("game round state machine", () => {
     const preRecordedGiveUp = applyGiveUp(preRecordedDeck);
     expect(preRecordedGiveUp.nextDeck.gaveUp).toBe(true);
     expect(preRecordedGiveUp.shouldRecordStats).toBe(false);
+  });
+
+  it("supports reduced 3-try limit and county restriction when filtered", () => {
+    expect(getMaxTryCount(false)).toBe(MAX_TRY_COUNT);
+    expect(getMaxTryCount(true)).toBe(FILTERED_MAX_TRY_COUNT);
+    expect(FILTERED_MAX_TRY_COUNT).toBe(3);
+
+    const sandefjord = requireMunicipality("Sandefjord");
+    const allowedVestfold = new Set([
+      requireMunicipality("Sandefjord").code,
+      requireMunicipality("Tønsberg").code,
+      requireMunicipality("Larvik").code,
+      requireMunicipality("Horten").code,
+      requireMunicipality("Holmestrand").code,
+      requireMunicipality("Færder").code,
+    ]);
+
+    let deck = createInitialDeck(Array.from(allowedVestfold), () => 0, "39");
+
+    // Rejects a municipality outside the selected county
+    const outOfCounty = applyGuess(
+      deck,
+      "Bergen",
+      sandefjord,
+      FILTERED_MAX_TRY_COUNT,
+      allowedVestfold,
+    );
+    expect(outOfCounty.result.ok).toBe(false);
+    if (!outOfCounty.result.ok) {
+      expect(outOfCounty.result.error).toContain("valgte fylker");
+    }
+
+    // Loses after 3 wrong guesses inside the county
+    for (const wrong of ["Tønsberg", "Larvik", "Horten"]) {
+      const outcome = applyGuess(
+        deck,
+        wrong,
+        sandefjord,
+        FILTERED_MAX_TRY_COUNT,
+        allowedVestfold,
+      );
+      expect(outcome.result.ok).toBe(true);
+      deck = outcome.nextDeck;
+    }
+    expect(isRoundLost(deck.guesses, deck.gaveUp, FILTERED_MAX_TRY_COUNT)).toBe(
+      true,
+    );
+    expect(
+      isRoundEnded(deck.guesses, deck.gaveUp, FILTERED_MAX_TRY_COUNT),
+    ).toBe(true);
   });
 });

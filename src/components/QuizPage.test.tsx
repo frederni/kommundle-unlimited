@@ -149,4 +149,43 @@ describe("QuizPage integration", () => {
     expect(requireSavedDeck("kommunevapen").roundNumber).toBe(1);
     expect(requireSavedDeck("kommunevapen").guesses).toEqual([]);
   });
+
+  it("restricts pool, autocomplete, and try count to 3 when county filter is active", async () => {
+    const user = userEvent.setup();
+    window.location.hash = "#/kommunevapen";
+    render(<App />);
+
+    await screen.findByRole("combobox", { name: "Skriv inn kommunenavn" });
+    expect(
+      screen.getAllByRole("button", { name: "Fokuser skrivefelt" }),
+    ).toHaveLength(6);
+
+    // Open settings and select Vestfold (6 municipalities)
+    await user.click(screen.getByRole("button", { name: "Innstillinger" }));
+    await user.click(screen.getByLabelText(/Vestfold/));
+    await user.click(screen.getByRole("button", { name: "Lukk" }));
+
+    // Filter banner appears with 3 tries and only 3 guess rows render
+    expect(
+      screen.getByText(/Fylker: Vestfold \(3 forsøk\)/),
+    ).toBeInTheDocument();
+    expect(
+      screen.getAllByRole("button", { name: "Fokuser skrivefelt" }),
+    ).toHaveLength(3);
+
+    // Target municipality in saved deck belongs to Vestfold
+    const filteredDeck = requireSavedDeck("kommunevapen");
+    expect(filteredDeck.filterKey).toBe("39");
+    const target = getMunicipalityByCode(filteredDeck.currentCode);
+    expect(target?.county).toBe("Vestfold");
+
+    // Autocomplete excludes out-of-county municipalities like Bergen
+    const input = screen.getByRole("combobox", {
+      name: "Skriv inn kommunenavn",
+    });
+    await user.type(input, "Bergen");
+    expect(
+      screen.queryByRole("option", { name: "Bergen" }),
+    ).not.toBeInTheDocument();
+  });
 });

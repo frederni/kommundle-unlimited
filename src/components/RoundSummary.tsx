@@ -15,6 +15,7 @@ interface RoundSummaryProps {
   roundNumber: number;
   guesses: Guess[];
   won: boolean;
+  maxTries: number;
   settingsData: SettingsData;
   nextButtonRef: React.RefObject<HTMLButtonElement | null>;
   onNextRound: () => void;
@@ -27,6 +28,7 @@ export function RoundSummary({
   roundNumber,
   guesses,
   won,
+  maxTries,
   settingsData,
   nextButtonRef,
   onNextRound,
@@ -64,6 +66,7 @@ export function RoundSummary({
           roundNumber={roundNumber}
           guesses={guesses}
           won={won}
+          maxTries={maxTries}
           settingsData={settingsData}
           onCopied={onCopied}
         />

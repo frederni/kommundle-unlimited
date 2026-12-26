@@ -67,6 +67,11 @@ export function InfoPanel({
           dag! Kommunene stokkes tilfeldig uten gjentakelser til hele bunken er
           spilt gjennom.
         </p>
+
+        <p>
+          I innstillinger kan du filtrere til utvalgte fylker. Når fylkesfilter
+          er aktivt får du 3 forsøk i stedet for 6.
+        </p>
       </div>
 
       <div className="space-y-3 border-b border-slate-200 dark:border-slate-700 pb-4 mb-4">

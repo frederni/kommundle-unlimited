@@ -3,7 +3,7 @@ import { getMultilingualAliases, municipalities } from "./municipalities";
 import type { Municipality } from "./types";
 
 export interface SloganEntry {
-  municipality: string;
+  code: string;
   slogan: string;
 }
 
@@ -14,16 +14,16 @@ export interface SloganSegment {
 
 export const slogans: SloganEntry[] = rawSlogans as SloganEntry[];
 
-const sloganByMunicipalityName = new Map<string, string>(
-  slogans.map((entry) => [entry.municipality, entry.slogan]),
+const sloganByCode = new Map<string, string>(
+  slogans.map((entry) => [entry.code, entry.slogan]),
 );
 
 export const municipalitiesWithSlogan: Municipality[] = municipalities.filter(
-  (m) => sloganByMunicipalityName.has(m.name),
+  (m) => sloganByCode.has(m.code),
 );
 
 export function getSloganForMunicipality(municipality: Municipality): string {
-  return sloganByMunicipalityName.get(municipality.name) ?? "";
+  return sloganByCode.get(municipality.code) ?? "";
 }
 
 function escapeRegExp(value: string): string {

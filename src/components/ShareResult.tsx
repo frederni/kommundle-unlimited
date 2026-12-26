@@ -14,6 +14,7 @@ interface ShareResultProps {
   roundNumber: number;
   guesses: Guess[];
   won: boolean;
+  maxTries?: number;
   settingsData: SettingsData;
   onCopied: (message: string) => void;
 }
@@ -23,15 +24,14 @@ export function ShareResult({
   roundNumber,
   guesses,
   won,
+  maxTries = MAX_TRY_COUNT,
   settingsData,
   onCopied,
 }: ShareResultProps) {
   const shareTag = getQuizConfig(mode).shareTag;
 
   const shareText = useMemo(() => {
-    const score = won
-      ? `${guesses.length}/${MAX_TRY_COUNT}`
-      : `X/${MAX_TRY_COUNT}`;
+    const score = won ? `${guesses.length}/${maxTries}` : `X/${maxTries}`;
     const title = `#${shareTag} Runde #${roundNumber} ${score}`;
     const rows = guesses
       .map((g) => {
@@ -42,7 +42,7 @@ export function ShareResult({
 
     const url = typeof window !== "undefined" ? window.location.href : "";
     return [title, rows, url].filter(Boolean).join("\n");
-  }, [guesses, roundNumber, settingsData.theme, shareTag, won]);
+  }, [guesses, maxTries, roundNumber, settingsData.theme, shareTag, won]);
 
   const handleCopy = async () => {
     try {

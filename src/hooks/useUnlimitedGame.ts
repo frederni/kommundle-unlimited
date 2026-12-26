@@ -12,6 +12,7 @@ import {
   isRoundEnded,
   isRoundLost,
   isRoundWon,
+  MAX_TRY_COUNT,
   type SubmitGuessResult,
 } from "../domain/game";
 import { getMunicipalityByCode } from "../domain/municipalities";
@@ -23,6 +24,12 @@ import {
 } from "../domain/stats";
 import type { Guess, Municipality, QuizMode, StatsData } from "../domain/types";
 import { clearAllPlayData } from "../infra/storage";
+
+export interface UnlimitedGameOptions {
+  maxTries?: number;
+  filterKey?: string;
+  allowedCodes?: ReadonlySet<string>;
+}
 
 export interface UnlimitedGameController {
   target: Municipality;
@@ -45,6 +52,7 @@ export interface UnlimitedGameController {
 
 interface ModeGameState {
   mode: QuizMode;
+  filterKey: string;
   deck: DeckState;
   stats: StatsData;
   needsInitialPersist: boolean;
@@ -53,11 +61,13 @@ interface ModeGameState {
 function initModeState(
   mode: QuizMode,
   poolCodes: readonly string[],
+  filterKey: string,
 ): ModeGameState {
-  const existing = loadDeck(mode, poolCodes);
+  const existing = loadDeck(mode, poolCodes, filterKey);
   return {
     mode,
-    deck: existing ?? createInitialDeck(poolCodes),
+    filterKey,
+    deck: existing ?? createInitialDeck(poolCodes, Math.random, filterKey),
     stats: loadStats(mode),
     needsInitialPersist: existing === null,
   };
@@ -66,31 +76,49 @@ function initModeState(
 export function useUnlimitedGame(
   mode: QuizMode,
   pool: readonly Municipality[],
+  options: UnlimitedGameOptions = {},
 ): UnlimitedGameController {
+  const maxTries = options.maxTries ?? MAX_TRY_COUNT;
+  const filterKey = options.filterKey ?? "all";
+  const allowedCodes = options.allowedCodes;
+
   const poolCodes = useMemo(() => pool.map((m) => m.code), [pool]);
 
   const [state, setState] = useState<ModeGameState>(() =>
-    initModeState(mode, poolCodes),
+    initModeState(mode, poolCodes, filterKey),
   );
 
-  // Synchronously reload when `mode` changes so stale mode state is never rendered or persisted
+  // Synchronously reload when `mode` or `filterKey` changes so stale state is never rendered or persisted
   let activeState = state;
-  if (state.mode !== mode) {
-    activeState = initModeState(mode, poolCodes);
+  if (state.mode !== mode || state.filterKey !== filterKey) {
+    activeState = initModeState(mode, poolCodes, filterKey);
     setState(activeState);
   }
 
-  // Persist an initial deck once if the mode had no saved deck yet
+  // Persist an initial deck once if the mode/filter had no saved deck yet
   useEffect(() => {
-    if (state.mode === mode && state.needsInitialPersist) {
+    if (
+      state.mode === mode &&
+      state.filterKey === filterKey &&
+      state.needsInitialPersist
+    ) {
       saveDeck(mode, state.deck);
       setState((prev) =>
-        prev.mode === mode && prev.needsInitialPersist
+        prev.mode === mode &&
+        prev.filterKey === filterKey &&
+        prev.needsInitialPersist
           ? { ...prev, needsInitialPersist: false }
           : prev,
       );
     }
-  }, [mode, state.mode, state.deck, state.needsInitialPersist]);
+  }, [
+    mode,
+    filterKey,
+    state.mode,
+    state.filterKey,
+    state.deck,
+    state.needsInitialPersist,
+  ]);
 
   const { deck, stats } = activeState;
 
@@ -103,12 +131,12 @@ export function useUnlimitedGame(
   }, [deck.currentCode, pool]);
 
   const won = isRoundWon(deck.guesses);
-  const lost = isRoundLost(deck.guesses, deck.gaveUp);
-  const gameEnded = isRoundEnded(deck.guesses, deck.gaveUp);
+  const lost = isRoundLost(deck.guesses, deck.gaveUp, maxTries);
+  const gameEnded = isRoundEnded(deck.guesses, deck.gaveUp, maxTries);
 
   const submitGuess = useCallback(
     (input: string): SubmitGuessResult => {
-      const outcome = applyGuess(deck, input, target);
+      const outcome = applyGuess(deck, input, target, maxTries, allowedCodes);
       if (!outcome.result.ok) {
         return outcome.result;
       }
@@ -120,6 +148,7 @@ export function useUnlimitedGame(
 
       setState({
         mode,
+        filterKey,
         deck: outcome.nextDeck,
         stats: nextStats,
         needsInitialPersist: false,
@@ -127,11 +156,11 @@ export function useUnlimitedGame(
 
       return outcome.result;
     },
-    [deck, mode, stats, target],
+    [allowedCodes, deck, filterKey, maxTries, mode, stats, target],
   );
 
   const giveUp = useCallback(() => {
-    const outcome = applyGiveUp(deck);
+    const outcome = applyGiveUp(deck, maxTries);
     if (outcome.nextDeck === deck) {
       return;
     }
@@ -143,11 +172,12 @@ export function useUnlimitedGame(
 
     setState({
       mode,
+      filterKey,
       deck: outcome.nextDeck,
       stats: nextStats,
       needsInitialPersist: false,
     });
-  }, [deck, mode, stats]);
+  }, [deck, filterKey, maxTries, mode, stats]);
 
   const nextRound = useCallback(() => {
     const nextDeck = advanceDeck(deck, poolCodes);
@@ -155,31 +185,34 @@ export function useUnlimitedGame(
     setState((prev) => ({
       ...prev,
       mode,
+      filterKey,
       deck: nextDeck,
       needsInitialPersist: false,
     }));
-  }, [deck, mode, poolCodes]);
+  }, [deck, filterKey, mode, poolCodes]);
 
   const clearStats = useCallback(() => {
     const emptyStats = resetStats(mode);
     setState((prev) => ({
       ...prev,
       mode,
+      filterKey,
       stats: emptyStats,
     }));
-  }, [mode]);
+  }, [filterKey, mode]);
 
   const clearAllData = useCallback(() => {
     clearAllPlayData();
-    const freshDeck = createInitialDeck(poolCodes);
+    const freshDeck = createInitialDeck(poolCodes, Math.random, filterKey);
     saveDeck(mode, freshDeck);
     setState({
       mode,
+      filterKey,
       deck: freshDeck,
       stats: createEmptyStats(),
       needsInitialPersist: false,
     });
-  }, [mode, poolCodes]);
+  }, [filterKey, mode, poolCodes]);
 
   return {
     target,

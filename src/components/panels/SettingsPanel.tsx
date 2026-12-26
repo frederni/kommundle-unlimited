@@ -1,3 +1,5 @@
+import { COUNTIES, isCountyFilterActive } from "../../domain/counties";
+import { FILTERED_MAX_TRY_COUNT, MAX_TRY_COUNT } from "../../domain/game";
 import type { QuizMode, SettingsData } from "../../domain/types";
 import { Modal } from "./Modal";
 
@@ -16,6 +18,19 @@ export function SettingsPanel({
   settingsData,
   updateSettings,
 }: SettingsPanelProps) {
+  const isFiltered = isCountyFilterActive(settingsData.selectedCounties);
+  const selectedSet = new Set(settingsData.selectedCounties);
+
+  const toggleCounty = (countyCode: string) => {
+    const next = new Set(selectedSet);
+    if (next.has(countyCode)) {
+      next.delete(countyCode);
+    } else {
+      next.add(countyCode);
+    }
+    updateSettings({ selectedCounties: Array.from(next) });
+  };
+
   return (
     <Modal title="Innstillinger" isOpen={isOpen} onClose={onClose}>
       <div className="space-y-4">
@@ -53,6 +68,49 @@ export function SettingsPanel({
             <option value="light">Lyst</option>
             <option value="dark">Mørkt</option>
           </select>
+        </div>
+
+        <div className="pt-4 border-t border-slate-200 dark:border-slate-700 space-y-3">
+          <div className="flex items-baseline justify-between gap-2">
+            <div>
+              <h3 className="font-bold">Fylkesfilter</h3>
+              <p className="text-xs text-slate-500 dark:text-slate-400">
+                Begrens til utvalgte fylker ({FILTERED_MAX_TRY_COUNT} forsøk i
+                stedet for {MAX_TRY_COUNT})
+              </p>
+            </div>
+            {isFiltered && (
+              <button
+                type="button"
+                onClick={() => updateSettings({ selectedCounties: [] })}
+                className="text-xs underline text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white whitespace-nowrap cursor-pointer"
+              >
+                Alle fylker
+              </button>
+            )}
+          </div>
+
+          <div className="grid grid-cols-2 gap-x-3 gap-y-2">
+            {COUNTIES.map((county) => (
+              <label
+                key={county.code}
+                className="flex items-center gap-2 text-sm cursor-pointer"
+              >
+                <input
+                  type="checkbox"
+                  checked={selectedSet.has(county.code)}
+                  onChange={() => toggleCounty(county.code)}
+                  className="w-4 h-4 accent-green-600 shrink-0"
+                />
+                <span className="truncate">
+                  {county.name}{" "}
+                  <span className="text-xs text-slate-500 dark:text-slate-400">
+                    ({county.municipalityCount})
+                  </span>
+                </span>
+              </label>
+            ))}
+          </div>
         </div>
 
         {mode === "kommunevapen" && (

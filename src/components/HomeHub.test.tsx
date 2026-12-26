@@ -13,6 +13,7 @@ const DEFAULT_TEST_SETTINGS: SettingsData = {
   rotationMode: false,
   distanceUnit: "km",
   theme: "light",
+  selectedCounties: [],
 };
 
 function HomeHubHarness({

@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { getMunicipalityByCode } from "./municipalities";
 import {
   hasRedactedMention,
   municipalitiesWithSlogan,
@@ -64,9 +65,14 @@ describe("slogan redaction", () => {
   });
 
   it("redacts all 26 explicit municipality mentions across the full dataset", () => {
-    const redactedEntries = slogans.filter((entry) =>
-      hasRedactedMention(entry.slogan, entry.municipality),
-    );
+    const redactedEntries = slogans.filter((entry) => {
+      const municipality = getMunicipalityByCode(entry.code);
+      expect(municipality).toBeDefined();
+      return (
+        municipality !== undefined &&
+        hasRedactedMention(entry.slogan, municipality.name)
+      );
+    });
     expect(redactedEntries.length).toBe(26);
     expect(municipalitiesWithSlogan.length).toBe(slogans.length);
   });

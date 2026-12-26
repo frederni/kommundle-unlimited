@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
+import { normalizeSelectedCounties } from "../domain/counties";
 import type { SettingsData } from "../domain/types";
 import { readJson, STORAGE_KEYS, writeJson } from "../infra/storage";
 
@@ -11,6 +12,7 @@ function getDefaultSettings(): SettingsData {
     rotationMode: false,
     distanceUnit: "km",
     theme: prefersDark ? "dark" : "light",
+    selectedCounties: [],
   };
 }
 
@@ -20,7 +22,18 @@ function loadSettings(): SettingsData {
   if (parsed === null || typeof parsed !== "object") {
     return defaults;
   }
-  return { ...defaults, ...parsed };
+  const selectedCounties = Array.isArray(parsed.selectedCounties)
+    ? normalizeSelectedCounties(
+        parsed.selectedCounties.filter(
+          (c): c is string => typeof c === "string",
+        ),
+      )
+    : [];
+  return {
+    ...defaults,
+    ...parsed,
+    selectedCounties,
+  };
 }
 
 export function useSettings(): [
@@ -40,7 +53,14 @@ export function useSettings(): [
 
   const updateSettings = useCallback((patch: Partial<SettingsData>) => {
     setSettings((prev) => {
-      const next = { ...prev, ...patch };
+      const next: SettingsData = {
+        ...prev,
+        ...patch,
+        selectedCounties:
+          patch.selectedCounties !== undefined
+            ? normalizeSelectedCounties(patch.selectedCounties)
+            : prev.selectedCounties,
+      };
       writeJson(STORAGE_KEYS.settings, next);
       return next;
     });

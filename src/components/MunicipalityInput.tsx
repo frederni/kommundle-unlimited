@@ -10,6 +10,7 @@ interface MunicipalityInputProps {
   value: string;
   onChange: (value: string) => void;
   guessedCodes: ReadonlySet<string>;
+  allowedCodes?: ReadonlySet<string>;
 }
 
 export function MunicipalityInput({
@@ -17,6 +18,7 @@ export function MunicipalityInput({
   value,
   onChange,
   guessedCodes,
+  allowedCodes,
 }: MunicipalityInputProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
@@ -25,8 +27,8 @@ export function MunicipalityInput({
   const listboxId = useId();
 
   const suggestions = useMemo(
-    () => searchMunicipalities(value, guessedCodes),
-    [value, guessedCodes],
+    () => searchMunicipalities(value, guessedCodes, 40, allowedCodes),
+    [value, guessedCodes, allowedCodes],
   );
 
   const safeActiveIndex =
@@ -84,7 +86,11 @@ export function MunicipalityInput({
       );
     } else if (e.key === "Enter") {
       const exactMatch = findMunicipalityByName(value);
-      if (exactMatch !== undefined && !guessedCodes.has(exactMatch.code)) {
+      const isAllowed =
+        exactMatch !== undefined &&
+        !guessedCodes.has(exactMatch.code) &&
+        (allowedCodes === undefined || allowedCodes.has(exactMatch.code));
+      if (isAllowed) {
         setIsOpen(false);
         return;
       }

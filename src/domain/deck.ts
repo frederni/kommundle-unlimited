@@ -16,6 +16,8 @@ export interface DeckState {
   statsRecorded: boolean;
   /** Deterministic random angle [0, 360) for this round */
   rotationAngle: number;
+  /** Active county filter signature ("all" or sorted county codes) */
+  filterKey?: string;
 }
 
 function shuffleCodes(
@@ -38,6 +40,7 @@ function shuffleCodes(
 export function createInitialDeck(
   poolCodes: readonly string[],
   rng: () => number = Math.random,
+  filterKey = "all",
 ): DeckState {
   const shuffled = shuffleCodes(poolCodes, rng);
   const [currentCode, ...queue] = shuffled;
@@ -52,6 +55,7 @@ export function createInitialDeck(
     gaveUp: false,
     statsRecorded: false,
     rotationAngle: Math.floor(rng() * 360),
+    filterKey,
   };
 }
 
@@ -87,12 +91,14 @@ export function advanceDeck(
     gaveUp: false,
     statsRecorded: false,
     rotationAngle: Math.floor(rng() * 360),
+    filterKey: state.filterKey ?? "all",
   };
 }
 
 export function loadDeck(
   mode: QuizMode,
   poolCodes: readonly string[],
+  filterKey = "all",
 ): DeckState | null {
   const validSet = new Set(poolCodes);
   const parsed = readJson<Partial<DeckState>>(STORAGE_KEYS.deck(mode));
@@ -102,7 +108,8 @@ export function loadDeck(
     typeof parsed.currentCode === "string" &&
     validSet.has(parsed.currentCode) &&
     Array.isArray(parsed.queue) &&
-    Array.isArray(parsed.guesses)
+    Array.isArray(parsed.guesses) &&
+    (parsed.filterKey ?? "all") === filterKey
   ) {
     return {
       queue: parsed.queue.filter(
@@ -120,6 +127,7 @@ export function loadDeck(
         typeof parsed.rotationAngle === "number"
           ? parsed.rotationAngle
           : Math.floor(Math.random() * 360),
+      filterKey,
     };
   }
   return null;

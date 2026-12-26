@@ -1,6 +1,13 @@
 import type React from "react";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { MAX_TRY_COUNT } from "../domain/game";
+import {
+  filterMunicipalitiesByCounties,
+  formatSelectedCounties,
+  getCountyFilterKey,
+  isCountyFilterActive,
+} from "../domain/counties";
+import { getMaxTryCount } from "../domain/game";
+import { municipalities } from "../domain/municipalities";
 import { type AppRoute, getQuizConfig, type QuizMode } from "../domain/quizzes";
 import type { SettingsData } from "../domain/types";
 import { useToast } from "../hooks/useToast";
@@ -32,9 +39,34 @@ export function QuizPage({
   navigate,
 }: QuizPageProps) {
   const config = getQuizConfig(mode);
-  const pool = useMemo(() => config.getPool(), [config]);
+  const selectedCounties = settingsData.selectedCounties;
+  const isFiltered = isCountyFilterActive(selectedCounties);
+  const filterKey = getCountyFilterKey(selectedCounties);
+  const maxTries = getMaxTryCount(isFiltered);
 
-  const game = useUnlimitedGame(mode, pool);
+  const pool = useMemo(
+    () => filterMunicipalitiesByCounties(config.getPool(), selectedCounties),
+    [config, selectedCounties],
+  );
+
+  const allowedCodes = useMemo(
+    () =>
+      isFiltered
+        ? new Set(
+            filterMunicipalitiesByCounties(
+              municipalities,
+              selectedCounties,
+            ).map((m) => m.code),
+          )
+        : undefined,
+    [isFiltered, selectedCounties],
+  );
+
+  const game = useUnlimitedGame(mode, pool, {
+    maxTries,
+    filterKey,
+    allowedCodes,
+  });
   const { toast, showToast, dismissToast } = useToast();
   const [currentGuess, setCurrentGuess] = useState("");
   const [infoOpen, setInfoOpen] = useState(false);
@@ -49,10 +81,10 @@ export function QuizPage({
   }, [config.pageTitle]);
 
   useEffect(() => {
-    if (game.roundNumber > 0) {
+    if (game.roundNumber > 0 || filterKey !== "") {
       setCurrentGuess("");
     }
-  }, [game.roundNumber]);
+  }, [game.roundNumber, filterKey]);
 
   useEffect(() => {
     if (game.gameEnded) {
@@ -141,6 +173,22 @@ export function QuizPage({
           onOpenSettings={() => setSettingsOpen(true)}
         />
 
+        {isFiltered && (
+          <div className="mt-2 px-2.5 py-1.5 border border-slate-300 dark:border-slate-700 flex items-center justify-between gap-2 text-xs text-slate-600 dark:text-slate-300">
+            <span className="truncate">
+              Fylker: {formatSelectedCounties(selectedCounties)} ({maxTries}{" "}
+              forsøk)
+            </span>
+            <button
+              type="button"
+              onClick={() => setSettingsOpen(true)}
+              className="underline hover:text-slate-900 dark:hover:text-white shrink-0 cursor-pointer"
+            >
+              Endre
+            </button>
+          </div>
+        )}
+
         <main className="flex-1 flex flex-col">
           {mode === "kommunevapen" && (
             <CoatOfArmsPrompt
@@ -160,8 +208,8 @@ export function QuizPage({
 
           <div className="my-2">
             <Guesses
-              key={`${mode}-${game.roundNumber}`}
-              rowCount={MAX_TRY_COUNT}
+              key={`${mode}-${filterKey}-${game.roundNumber}`}
+              rowCount={maxTries}
               guesses={game.guesses}
               settingsData={settingsData}
               inputRef={inputRef}
@@ -176,6 +224,7 @@ export function QuizPage({
                 roundNumber={game.roundNumber}
                 guesses={game.guesses}
                 won={game.won}
+                maxTries={maxTries}
                 settingsData={settingsData}
                 nextButtonRef={nextButtonRef}
                 onNextRound={handleNextRound}
@@ -188,6 +237,7 @@ export function QuizPage({
                   value={currentGuess}
                   onChange={setCurrentGuess}
                   guessedCodes={guessedCodes}
+                  allowedCodes={allowedCodes}
                 />
                 <div className="flex gap-2">
                   <button
